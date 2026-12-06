@@ -1,0 +1,78 @@
+<p align="center">
+  <img src="./assets/holographic-foil.svg" width="100%" alt="Evan Huang — AI 与前线部署工程师（FDE）。AI 与智能体系统、软件云与低代码、数据架构与交付。">
+</p>
+
+<p align="center">
+  <a href="https://evanh.dev/zh/"><b>evanh.dev</b></a> ·
+  <a href="https://www.linkedin.com/in/evan-h-165976301/">领英</a> ·
+  <a href="mailto:yuxianghuang2026@gmail.com">邮箱</a> ·
+  <a href="README.md">English</a>
+</p>
+
+### 档案 · dossier
+
+**模型能回答一个问题，还不等于一个能用起来的系统。** 我搭建并测试让人放心依赖的软件：AI 要通过的规则、签字拍板的人，以及事后可核对的记录。
+
+我叫黄钰祥（Evan），在霍巴特。现任 [AIA-Institute](https://aia-institute.org/) 代理 CTO、[Strategy&Ops Consultancy](https://strategyandops.net/) IT & Digital Systems 实习生，在[塔斯马尼亚大学](https://www.utas.edu.au/)读信息技术与系统硕士，并在 UTAS Motorsport 做激光雷达感知。此前完成过四段全职工程实习（清秋科技、[腾讯](https://www.tencent.com/)、[完美世界](https://www.pwrd.com/en/)、[莉莉丝](https://www.lilithgames.com/)）并联合创立过两家创业公司。欢迎塔州的 AI 工程师、前线部署工程师（FDE）、毕业生、兼职与实习机会。
+
+### 经历与上线产品
+
+- **[AIA-Institute](https://aia-institute.org/)** · 代理 CTO · 2026 至今 — 面向澳大利亚机构的 AI 平台技术设计与搭建（未公开发布）。
+- **[Strategy&Ops Consultancy](https://strategyandops.net/)** · IT & Digital Systems Intern · 2026 — [Sustainability Training Institute](https://strategyandops.net/sustainability-training-institute/) 平台运营与可搜索成员目录上线。
+- **Qingqiu Technology** · 软件工程实习 · 2025 – 26 — Cursor 式 AI 编程 IDE：Codex 与 Claude 接入、提示词与上下文管理、Node.js 工作流与测试。
+- **[腾讯](https://www.tencent.com/)** · 游戏系统技术实习 · 2025 — 大规模遥测与参数分析、数值建模、Lua 原型与状态机测试（[《王者荣耀》](https://play.google.com/store/apps/details?id=com.levelinfinite.sgameGlobal&hl=en&gl=AU)、[《王者荣耀：世界》](https://world.qq.com/)）。
+- **[完美世界](https://www.pwrd.com/en/)** · AI 工作流工程实习 · 2023 – 24 — 多模态资产数据集、LoRA 微调与 Jenkins/Unity CI 自动化（[《一拳超人：世界》](https://www.gematsu.com/games/one-punch-man-world)）。
+- **AR Platform**（创业） · 联合创始人、技术负责人 · 2023 – 24 — 面向 LBS AR 应用的 2D 到 3D 自动化多模态内容管线。
+- **[莉莉丝](https://www.lilithgames.com/)** · AI 工作流工程实习 · 2023 — Python/C# 批处理自动化、LoRA 微调与多工具生成管线及团队赋能（[《剑与远征：启程》](https://play.google.com/store/apps/details?id=com.farlightgames.igame.gp&hl=en&gl=AU)、[《剑与远征》](https://play.google.com/store/apps/details?id=com.lilithgame.hgame.gp&hl=en&gl=AU)、[《万国觉醒》](https://play.google.com/store/apps/details?id=com.lilithgame.roc.gp&hl=en&gl=AU)）。
+
+**论文发表**：合著两篇 ACM 论文，分别为[元宇宙金融教育](https://dl.acm.org/doi/10.1145/3802133.3802247)（2026）与[随机森林预测学生表现](https://dl.acm.org/doi/10.1145/3732299.3732326)（2025）。
+
+### 入口 · P · T · C
+
+| [**P0 · 项目作品集**](https://github.com/Zeeekrom/p0-projects/blob/main/README.zh-CN.md) | [**T0 · 技术实验室**](https://github.com/Zeeekrom/t0-tech-lab/blob/main/README.zh-CN.md) | [**C0 · 代码之外的能力**](https://github.com/Zeeekrom/c0-beyond-code/blob/main/README.zh-CN.md) |
+|:--|:--|:--|
+| 从实际需求出发做的系统，多数来自塔州：对应需求、验证结果与在线入口。 | 一次钻一项技术：用、拆、重建一小块、对比，沉淀回产品项目。 | 思维方法与每日 AI 信号分诊：怎么提问、怎么核查、怎么闭环落地。 |
+
+### 能力 · abilities
+
+| 能力维度 | 技术栈与工程实践 | 应用位置 |
+|:--|:--|:--|
+| **AI 与智能体系统** | 大模型、多智能体、MCP、RAG、护栏、评测与人工审批闭环 | 清秋 AI 编程 IDE · [Rivulet LocalOps](https://github.com/Zeeekrom/rivulet-localops/blob/main/README.zh-CN.md) · [Payment Reconciliation Engine](https://github.com/Zeeekrom/payment-reconciliation-engine/blob/main/README.zh-CN.md) · [AI 验证与评估工具](https://github.com/Zeeekrom/ai-verification-evaluation-showcase/blob/main/README.zh-CN.md) |
+| **软件、云与低代码** | Python、TypeScript、C#/.NET、FastAPI、React、Next.js、Azure、AWS、Docker、n8n、Power Platform | [Strategy&Ops Consultancy](https://strategyandops.net/) · [LifeOps Atlas](https://github.com/Zeeekrom/lifeops-atlas-showcase/blob/main/README.zh-CN.md) · [AgriSentry](https://github.com/Zeeekrom/agrisentry/blob/main/README.zh-CN.md) · [evanh.dev](https://evanh.dev/zh/) |
+| **数据、架构与交付** | SQL、PostgreSQL、DuckDB、Power BI、Langfuse、数据对账、方案架构与技术咨询 | [腾讯](https://www.tencent.com/) · [Parallax](https://github.com/Zeeekrom/parallax-showcase/blob/main/README.zh-CN.md) · [AgentOps & DevOps Lab](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/README.zh-CN.md) |
+| **仿真与交互技术** | ROS 2、CARLA、激光雷达、Unreal Engine 5、Unity、C++ | UTAS Motorsport（[MotorsportV2](https://github.com/Zeeekrom/MotorsportV2)）· [Cyber Finance City](https://github.com/Zeeekrom/cyber-finance-city/blob/main/README.zh-CN.md) · [Little Red: Sequel](https://github.com/Zeeekrom/little-red-sequel/blob/main/README.zh-CN.md) |
+
+### 项目与研究
+
+#### P 系列 · 系统与产品（[P0](https://github.com/Zeeekrom/p0-projects/blob/main/README.zh-CN.md)）
+| | 是什么 | 入口 |
+|:--|:--|:--|
+| **P1** · Rivulet LocalOps | 把书面议会政策变成规则检查、人工审批和审计账本 | [仓库](https://github.com/Zeeekrom/rivulet-localops/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/rivulet-localops/film/) · [回放](https://rivulet.evanh.dev/) |
+| **P3** · LifeOps Atlas | 个人运营系统：AI 只读与起草，不能越权改记录 | [仓库](https://github.com/Zeeekrom/lifeops-atlas-showcase/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/lifeops-atlas-showcase/video/) · [回放](https://lifeops.evanh.dev/) |
+| **P5** · AgriSentry | 把农场传感器读数变成由人签批的风险预警 | [仓库](https://github.com/Zeeekrom/agrisentry/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/agrisentry/film/) |
+| **P6** · Tasmania Student Notes | 七种语言学生刊物；多角色 AI 编辑部试运行中 | [仓库](https://github.com/Zeeekrom/tasmania-student-notes-showcase/blob/main/README.zh-CN.md) · [网站](https://tas-stu-notes-preview.azurewebsites.net/) |
+| **P7** · Evan.H Portfolio | 双渲染个人网站，AI 导览严格基于站内记录作答 | [仓库](https://github.com/Zeeekrom/evan-huang-portfolio/blob/main/README.zh-CN.md) · [evanh.dev](https://evanh.dev/zh/) |
+| **P8** · Parallax | 塔州两级政府公开地址记录的跨源对账 | [仓库](https://github.com/Zeeekrom/parallax-showcase/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/parallax-showcase/film/) |
+| **P9** · Payment Reconciliation Engine | 多渠道付款对账，带 AI 绕不过去的代码级安全闸门 | [仓库](https://github.com/Zeeekrom/payment-reconciliation-engine/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/payment-reconciliation-engine/film/) · [回放](https://agent.evanh.dev/) |
+| — · 早期交互作品 | Unreal Engine 5 与多智能体仿真作品 | [Cyber Finance City](https://github.com/Zeeekrom/cyber-finance-city/blob/main/README.zh-CN.md) · [Little Red: Sequel](https://github.com/Zeeekrom/little-red-sequel/blob/main/README.zh-CN.md) · [AI Town](https://github.com/Zeeekrom/ai-town-showcase/blob/main/README.zh-CN.md) |
+
+#### T 系列 · 技术实验室（[T0](https://github.com/Zeeekrom/t0-tech-lab/blob/main/README.zh-CN.md)）
+| | 方向 | 阶段 | 入口 |
+|:--|:--|:--|:--|
+| **T1** · AI 小实验室 | 小规模复现 AI 论文、开源工作流与想法（下设 `T1.1`–`T1.4` 专项） | 孵化中 | [ai-mini-lab](https://github.com/Zeeekrom/ai-mini-lab/blob/main/README.zh-CN.md) · [T0 总表](https://github.com/Zeeekrom/t0-tech-lab/blob/main/README.zh-CN.md) |
+| **T2** · 自己搭编程智能体 | 按模块逐步重建编程代理循环、审批与子智能体 | 已立项 | [coding-agents-showcase](https://github.com/Zeeekrom/coding-agents-showcase/blob/main/README.zh-CN.md) |
+| **T3** · AI 验证与评估工具 | 独立技术验收与团队就绪度评估 | 基线已验证 | [ai-verification-evaluation-showcase](https://github.com/Zeeekrom/ai-verification-evaluation-showcase/blob/main/README.zh-CN.md) |
+| **T4** · AI 视频实验室 | 用代码渲染项目讲解片（调研 40 个工具，已出 9 支片子） | 在做 | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase/blob/main/README.zh-CN.md) |
+| **T5** · AgentOps & DevOps Lab | 九段智能体工程流水线：隔离测试、跨厂商审查、追踪与回滚 | 在做 | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/README.zh-CN.md) |
+| **T6** · 智能体性能工程 | 不降质前提下的延迟、成本与模型路由受控实验 | 已立项 | [agent-performance-showcase](https://github.com/Zeeekrom/agent-performance-showcase/blob/main/README.zh-CN.md) |
+| **T7** · 个人记忆与情报闭环 | 跨端记忆、只读情报分诊与人审闸门 | 早期原型验证 | [T0 专栏](https://github.com/Zeeekrom/t0-tech-lab/blob/main/README.zh-CN.md#t7--个人记忆与情报闭环) |
+
+#### C 系列 · 代码之外的能力（[C0](https://github.com/Zeeekrom/c0-beyond-code/blob/main/README.zh-CN.md)）
+| | 方向 | 阶段 | 入口 |
+|:--|:--|:--|:--|
+| **C1** · AI 时代的思维方法 | 收录 18 条提问、核查与人机协作方法 | 方法已收，互动课计划中 | [C1](https://github.com/Zeeekrom/c0-beyond-code/blob/main/c1-thinking-methods/README.zh-CN.md) |
+| **C2** · AI 雷达 | 一天两次从 94 个信源筛选想法并闭环对接项目 | 雷达与人来挑在用 | [C2](https://github.com/Zeeekrom/c0-beyond-code/blob/main/c2-ai-radar/README.zh-CN.md) |
+
+---
+
+<sub>© 2026 Evan Huang，保留所有权利，见 [LICENSE](LICENSE)。未经书面许可，不得复制、抓取或用于训练、评估 AI 模型；欢迎分享链接。卡片模板改自 [awesome-github-profile (Holographic Foil)](https://github.com/beydemirfurkan/awesome-github-profile/tree/main/templates/09-avant-garde/holographic-foil)（[MIT](assets/THIRD-PARTY-LICENSE.txt)）。</sub>
