@@ -1,0 +1,78 @@
+<p align="center">
+  <img src="./assets/holographic-foil.svg" width="100%" alt="Evan Huang — AI & Forward Deployed Engineer. AI & Agent Systems, Software, Cloud & Low-Code, Data, Architecture & Delivery.">
+</p>
+
+<p align="center">
+  <a href="https://evanh.dev"><b>evanh.dev</b></a> ·
+  <a href="https://www.linkedin.com/in/evan-h-165976301/">LinkedIn</a> ·
+  <a href="mailto:yuxianghuang2026@gmail.com">Email</a> ·
+  <a href="README.zh-CN.md">中文</a>
+</p>
+
+### dossier
+
+**A model that answers is not a system that runs.** I build and test software other people have to rely on: the rules an AI has to pass, the person who signs, and the record that lets someone check it afterwards.
+
+I'm Yuxiang (Evan) Huang, based in Hobart. Currently acting CTO at [AIA-Institute](https://aia-institute.org/), IT & Digital Systems Intern at [Strategy&Ops Consultancy](https://strategyandops.net/), studying a Master of Information Technology and Systems at the [University of Tasmania](https://www.utas.edu.au/), and working on LiDAR perception with UTAS Motorsport. Previously I completed four full-time engineering internships (at Qingqiu Technology, [Tencent](https://www.tencent.com/), [Perfect World](https://www.pwrd.com/en/) and [Lilith Games](https://www.lilithgames.com/)) and co-founded two start-ups. Open to AI Engineer, Forward Deployed Engineer (FDE), graduate, part-time and internship roles in Tasmania.
+
+### experience & products
+
+- **[AIA-Institute](https://aia-institute.org/)** · Acting CTO · 2026 – now — Technical design and build of an AI platform for Australian organisations (pre-release).
+- **[Strategy&Ops Consultancy](https://strategyandops.net/)** · IT & Digital Systems Intern · 2026 — Platform operations and searchable directory delivery for the [Sustainability Training Institute](https://strategyandops.net/sustainability-training-institute/).
+- **Qingqiu Technology** · Software Engineer Intern · 2025 – 26 — Cursor-style AI coding IDE: Codex & Claude integration, prompt/context management, Node.js workflows and testing.
+- **[Tencent](https://www.tencent.com/)** · Technical Systems Intern · 2025 — Large-scale telemetry & parameter analytics, numerical modelling, Lua prototyping and state-machine testing ([Honor of Kings](https://play.google.com/store/apps/details?id=com.levelinfinite.sgameGlobal&hl=en&gl=AU), [Honor of Kings: World](https://world.qq.com/)).
+- **[Perfect World](https://www.pwrd.com/en/)** · AI Workflow Engineering Intern · 2023 – 24 — Multi-modal asset datasets, LoRA fine-tuning and Jenkins/Unity CI automation ([One Punch Man: World](https://www.gematsu.com/games/one-punch-man-world)).
+- **AR Platform** (start-up) · Co-founder, Technical Lead · 2023 – 24 — Automated 2D-to-3D multi-modal content pipeline for location-based AR applications.
+- **[Lilith Games](https://www.lilithgames.com/)** · AI Workflow Engineering Intern · 2023 — Python/C# batch automation, LoRA fine-tuning and multi-tool generative pipelines with team enablement ([AFK Journey](https://play.google.com/store/apps/details?id=com.farlightgames.igame.gp&hl=en&gl=AU), [AFK Arena](https://play.google.com/store/apps/details?id=com.lilithgame.hgame.gp&hl=en&gl=AU), [Rise of Kingdoms](https://play.google.com/store/apps/details?id=com.lilithgame.roc.gp&hl=en&gl=AU)).
+
+**Publications**: two co-authored ACM papers on [metaverse-based financial education](https://dl.acm.org/doi/10.1145/3802133.3802247) (2026) and [predicting student performance with Random Forest](https://dl.acm.org/doi/10.1145/3732299.3732326) (2025).
+
+### encounters · P · T · C
+
+| [**P0 · Projects**](https://github.com/Zeeekrom/p0-projects) | [**T0 · Technology Lab**](https://github.com/Zeeekrom/t0-tech-lab) | [**C0 · Beyond Code**](https://github.com/Zeeekrom/c0-beyond-code) |
+|:--|:--|:--|
+| Systems built from real needs, mostly in Tasmania: what the problem is, what works, and where to inspect it. | Deep-dive technical studies: use a technology, take it apart, rebuild a small part, compare. | Thinking methods & daily AI signal triage: framing problems, verifying claims, closing the loop. |
+
+### abilities
+
+| Capability | Stack & Practice | Where Applied |
+|:--|:--|:--|
+| **AI & Agent Systems** | LLMs, multi-agent systems, MCP, RAG, guardrails, evals, human-in-the-loop | Qingqiu AI Coding IDE · [Rivulet LocalOps](https://github.com/Zeeekrom/rivulet-localops) · [Payment Reconciliation Engine](https://github.com/Zeeekrom/payment-reconciliation-engine) · [AI Verification & Evaluation](https://github.com/Zeeekrom/ai-verification-evaluation-showcase) |
+| **Software, Cloud & Low-Code** | Python, TypeScript, C#/.NET, FastAPI, React, Next.js, Azure, AWS, Docker, n8n, Power Platform | [Strategy&Ops Consultancy](https://strategyandops.net/) · [LifeOps Atlas](https://github.com/Zeeekrom/lifeops-atlas-showcase) · [AgriSentry](https://github.com/Zeeekrom/agrisentry) · [evanh.dev](https://evanh.dev/) |
+| **Data, Architecture & Delivery** | SQL, PostgreSQL, DuckDB, Power BI, Langfuse, data reconciliation, solution architecture, consulting | [Tencent](https://www.tencent.com/) · [Parallax](https://github.com/Zeeekrom/parallax-showcase) · [AgentOps & DevOps Lab](https://github.com/Zeeekrom/agentops-devops-lab-showcase) |
+| **Simulation & Interactive** | ROS 2, CARLA, LiDAR, Unreal Engine 5, Unity, C++ | UTAS Motorsport ([MotorsportV2](https://github.com/Zeeekrom/MotorsportV2)) · [Cyber Finance City](https://github.com/Zeeekrom/cyber-finance-city) · [Little Red: Sequel](https://github.com/Zeeekrom/little-red-sequel) |
+
+### projects & studies
+
+#### P Series · Systems & Products ([P0](https://github.com/Zeeekrom/p0-projects))
+| | What it is | Links |
+|:--|:--|:--|
+| **P1** · Rivulet LocalOps | Written council policy turned into checks, human approval and an audit record | [repo](https://github.com/Zeeekrom/rivulet-localops) · [film](https://zeeekrom.github.io/rivulet-localops/film/) · [replay](https://rivulet.evanh.dev/) |
+| **P3** · LifeOps Atlas | Personal operations system: AI reads and drafts, never overwrites | [repo](https://github.com/Zeeekrom/lifeops-atlas-showcase) · [film](https://zeeekrom.github.io/lifeops-atlas-showcase/video/) · [replay](https://lifeops.evanh.dev/) |
+| **P5** · AgriSentry | Farm sensor readings turned into risk alerts approved by a person | [repo](https://github.com/Zeeekrom/agrisentry) · [film](https://zeeekrom.github.io/agrisentry/film/) |
+| **P6** · Tasmania Student Notes | Seven-language student publication; multi-role AI newsroom in trial | [repo](https://github.com/Zeeekrom/tasmania-student-notes-showcase) · [site](https://tas-stu-notes-preview.azurewebsites.net/) |
+| **P7** · Evan.H Portfolio | Dual-renderer portfolio with an AI guide grounded strictly in site records | [repo](https://github.com/Zeeekrom/evan-huang-portfolio) · [evanh.dev](https://evanh.dev/) |
+| **P8** · Parallax | Spatial & record reconciliation between two Tasmanian government sources | [repo](https://github.com/Zeeekrom/parallax-showcase) · [film](https://zeeekrom.github.io/parallax-showcase/film/) |
+| **P9** · Payment Reconciliation Engine | Multi-channel settlement with code-level gates the AI cannot override | [repo](https://github.com/Zeeekrom/payment-reconciliation-engine) · [film](https://zeeekrom.github.io/payment-reconciliation-engine/film/) · [replay](https://agent.evanh.dev/) |
+| — · Earlier Interactive Works | Unreal Engine 5 & multi-agent simulation projects | [Cyber Finance City](https://github.com/Zeeekrom/cyber-finance-city) · [Little Red: Sequel](https://github.com/Zeeekrom/little-red-sequel) · [AI Town](https://github.com/Zeeekrom/ai-town-showcase) |
+
+#### T Series · Technology Labs ([T0](https://github.com/Zeeekrom/t0-tech-lab))
+| | Focus | Stage | Links |
+|:--|:--|:--|:--|
+| **T1** · AI Mini Lab | Small-scale reproductions of AI papers, workflows and ideas (plus `T1.1`–`T1.4` tracks) | Incubating | [ai-mini-lab](https://github.com/Zeeekrom/ai-mini-lab) · [T0 index](https://github.com/Zeeekrom/t0-tech-lab) |
+| **T2** · Building a Coding Agent | Feature-by-feature rebuild of coding-agent loops, approvals and sub-agents | Planned | [coding-agents-showcase](https://github.com/Zeeekrom/coding-agents-showcase) |
+| **T3** · AI Verification & Evaluation | Independent technical checks & team-readiness evaluation | Baseline verified | [ai-verification-evaluation-showcase](https://github.com/Zeeekrom/ai-verification-evaluation-showcase) |
+| **T4** · AI Video Lab | Code-rendered project films (40 open tools surveyed, 9 pieces produced) | In progress | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase) |
+| **T5** · AgentOps & DevOps Lab | 9-stage pipeline: isolated testing, cross-vendor review, tracing, rollback | In progress | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase) |
+| **T6** · Agent Performance Engineering | Controlled latency, cost & routing benchmarks without losing accuracy | Planned | [agent-performance-showcase](https://github.com/Zeeekrom/agent-performance-showcase) |
+| **T7** · Memory & Intelligence Loop | Cross-session memory, read-only triage & human-gated updates | Early prototype | [T0 section](https://github.com/Zeeekrom/t0-tech-lab#t7--personal-memory--intelligence-loop) |
+
+#### C Series · Beyond Code ([C0](https://github.com/Zeeekrom/c0-beyond-code))
+| | Focus | Stage | Links |
+|:--|:--|:--|:--|
+| **C1** · Thinking Methods for the AI Era | 18 structured methods for asking, verifying and dividing work with AI | Methods collected; lessons planned | [C1](https://github.com/Zeeekrom/c0-beyond-code/blob/main/c1-thinking-methods/README.md) |
+| **C2** · AI Radar | Twice-daily 94-source radar loop from discovery to human-approved adoption | Radar & picking in use | [C2](https://github.com/Zeeekrom/c0-beyond-code/blob/main/c2-ai-radar/README.md) |
+
+---
+
+<sub>© 2026 Evan Huang. All rights reserved; see [LICENSE](LICENSE). Not to be copied, scraped or used to train or evaluate AI models without written permission; sharing links is welcome. Card template adapted from [awesome-github-profile (Holographic Foil)](https://github.com/beydemirfurkan/awesome-github-profile/tree/main/templates/09-avant-garde/holographic-foil) ([MIT](assets/THIRD-PARTY-LICENSE.txt)).</sub>

@@ -1,0 +1,6 @@
+Banner / card SVG in assets/holographic-foil.svg adapted from:
+  beydemirfurkan/awesome-github-profile (templates/09-avant-garde/holographic-foil)
+  https://github.com/beydemirfurkan/awesome-github-profile
+  License: MIT License (template SVG note: CC0)
+
+Previous banner in assets/hero.svg was also adapted from the same repository (MIT License).
