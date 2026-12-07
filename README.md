@@ -50,7 +50,7 @@ I'm Yuxiang (Evan) Huang, based in Hobart. Currently acting CTO at [AIA-Institut
 | **P1** · Rivulet LocalOps | Written council policy turned into checks, human approval and an audit record | [repo](https://github.com/Zeeekrom/rivulet-localops) · [film](https://zeeekrom.github.io/rivulet-localops/film/) · [replay](https://rivulet.evanh.dev/) |
 | **P3** · LifeOps Atlas | Personal operations system: AI reads and drafts, never overwrites | [repo](https://github.com/Zeeekrom/lifeops-atlas-showcase) · [film](https://zeeekrom.github.io/lifeops-atlas-showcase/video/) · [replay](https://lifeops.evanh.dev/) |
 | **P5** · AgriSentry | Farm sensor readings turned into risk alerts approved by a person | [repo](https://github.com/Zeeekrom/agrisentry) · [film](https://zeeekrom.github.io/agrisentry/film/) |
-| **P6** · Tasmania Student Notes | Seven-language student publication; multi-role AI newsroom in trial | [repo](https://github.com/Zeeekrom/tasmania-student-notes-showcase) · [site](https://tas-stu-notes-preview.azurewebsites.net/) |
+| **P6** · Tasmania Student Notes | Seven-language student publication; multi-role AI newsroom in trial | [repo](https://github.com/Zeeekrom/tasmania-student-notes-showcase) · [site](https://tas-stu-notes-preview.azurewebsites.net/) · [LinkedIn](https://www.linkedin.com/company/144045910/) |
 | **P7** · Evan.H Portfolio | Dual-renderer portfolio with an AI guide grounded strictly in site records | [repo](https://github.com/Zeeekrom/evan-huang-portfolio) · [evanh.dev](https://evanh.dev/) |
 | **P8** · Parallax | Spatial & record reconciliation between two Tasmanian government sources | [repo](https://github.com/Zeeekrom/parallax-showcase) · [film](https://zeeekrom.github.io/parallax-showcase/film/) |
 | **P9** · Payment Reconciliation Engine | Multi-channel settlement with code-level gates the AI cannot override | [repo](https://github.com/Zeeekrom/payment-reconciliation-engine) · [film](https://zeeekrom.github.io/payment-reconciliation-engine/film/) · [replay](https://agent.evanh.dev/) |
@@ -59,18 +59,18 @@ I'm Yuxiang (Evan) Huang, based in Hobart. Currently acting CTO at [AIA-Institut
 #### T Series · Technology Labs ([T0](https://github.com/Zeeekrom/t0-tech-lab))
 | | Focus | Stage | Links |
 |:--|:--|:--|:--|
-| **T1** · AI Mini Lab | Small-scale reproductions of AI papers, workflows and ideas (plus `T1.1`–`T1.4` tracks) | Incubating | [ai-mini-lab](https://github.com/Zeeekrom/ai-mini-lab) · [T0 index](https://github.com/Zeeekrom/t0-tech-lab) |
-| **T2** · Building a Coding Agent | Feature-by-feature rebuild of coding-agent loops, approvals and sub-agents | Planned | [coding-agents-showcase](https://github.com/Zeeekrom/coding-agents-showcase) |
-| **T3** · AI Verification & Evaluation | Independent technical checks & team-readiness evaluation | Baseline verified | [ai-verification-evaluation-showcase](https://github.com/Zeeekrom/ai-verification-evaluation-showcase) |
+| **T1** · AI Mini Lab | Small-scale reproductions (Entry 01: Byte-level BPE + `T1.1`–`T1.4` tracks) | Entry 01 published | [ai-mini-lab](https://github.com/Zeeekrom/ai-mini-lab) · [T0 index](https://github.com/Zeeekrom/t0-tech-lab) |
+| **T2** · Building a Coding Agent | 5-agent teardown + Pi SDK Module 01 (approval gate & loop guard) | Teardown + Module 01 | [coding-agents-showcase](https://github.com/Zeeekrom/coding-agents-showcase) |
+| **T3** · AI Verification & Evaluation | Independent P9 baseline & `delivery_audit` verification prototype | P9 + audit prototype | [ai-verification-evaluation-showcase](https://github.com/Zeeekrom/ai-verification-evaluation-showcase) |
 | **T4** · AI Video Lab | Code-rendered project films (40 open tools surveyed, 9 pieces produced) | In progress | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase) |
-| **T5** · AgentOps & DevOps Lab | 9-stage pipeline: isolated testing, cross-vendor review, tracing, rollback | In progress | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase) |
-| **T6** · Agent Performance Engineering | Controlled latency, cost & routing benchmarks without losing accuracy | Planned | [agent-performance-showcase](https://github.com/Zeeekrom/agent-performance-showcase) |
-| **T7** · Memory & Intelligence Loop | Cross-session memory, read-only triage & human-gated updates | Early prototype | [T0 section](https://github.com/Zeeekrom/t0-tech-lab#t7--personal-memory--intelligence-loop) |
+| **T5** · AgentOps & DevOps Lab | 9-stage pipeline, v1 context graph (`-33%` local calls) & [5-min demo](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/DEMO.md) | In progress | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase) |
+| **T6** · Agent Performance Engineering | Controlled latency, cost & routing benchmarks with `Inspect AI` | Spec locked (0 runs) | [agent-performance-showcase](https://github.com/Zeeekrom/agent-performance-showcase) |
+| **T7** · Memory & Intelligence Loop | Cross-session memory, read-only triage & human-gated updates | Early prototype | [personal-memory-radar-showcase](https://github.com/Zeeekrom/personal-memory-radar-showcase) |
 
 #### C Series · Beyond Code ([C0](https://github.com/Zeeekrom/c0-beyond-code))
 | | Focus | Stage | Links |
 |:--|:--|:--|:--|
-| **C1** · Thinking Methods for the AI Era | 18 structured methods for asking, verifying and dividing work with AI | Methods collected; lessons planned | [C1](https://github.com/Zeeekrom/c0-beyond-code/blob/main/c1-thinking-methods/README.md) |
+| **C1** · Thinking Methods for the AI Era | 18 structured methods, interactive lesson principles & Lesson 1 prototype spec | 18 methods + Lesson 1 spec | [C1](https://github.com/Zeeekrom/c0-beyond-code/blob/main/c1-thinking-methods/README.md) |
 | **C2** · AI Radar | Twice-daily 94-source radar loop from discovery to human-approved adoption | Radar & picking in use | [C2](https://github.com/Zeeekrom/c0-beyond-code/blob/main/c2-ai-radar/README.md) |
 
 ---

@@ -50,7 +50,7 @@
 | **P1** · Rivulet LocalOps | 把书面议会政策变成规则检查、人工审批和审计账本 | [仓库](https://github.com/Zeeekrom/rivulet-localops/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/rivulet-localops/film/) · [回放](https://rivulet.evanh.dev/) |
 | **P3** · LifeOps Atlas | 个人运营系统：AI 只读与起草，不能越权改记录 | [仓库](https://github.com/Zeeekrom/lifeops-atlas-showcase/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/lifeops-atlas-showcase/video/) · [回放](https://lifeops.evanh.dev/) |
 | **P5** · AgriSentry | 把农场传感器读数变成由人签批的风险预警 | [仓库](https://github.com/Zeeekrom/agrisentry/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/agrisentry/film/) |
-| **P6** · Tasmania Student Notes | 七种语言学生刊物；多角色 AI 编辑部试运行中 | [仓库](https://github.com/Zeeekrom/tasmania-student-notes-showcase/blob/main/README.zh-CN.md) · [网站](https://tas-stu-notes-preview.azurewebsites.net/) |
+| **P6** · Tasmania Student Notes | 七种语言学生刊物；多角色 AI 编辑部试运行中 | [仓库](https://github.com/Zeeekrom/tasmania-student-notes-showcase/blob/main/README.zh-CN.md) · [网站](https://tas-stu-notes-preview.azurewebsites.net/) · [领英主页](https://www.linkedin.com/company/144045910/) |
 | **P7** · Evan.H Portfolio | 双渲染个人网站，AI 导览严格基于站内记录作答 | [仓库](https://github.com/Zeeekrom/evan-huang-portfolio/blob/main/README.zh-CN.md) · [evanh.dev](https://evanh.dev/zh/) |
 | **P8** · Parallax | 塔州两级政府公开地址记录的跨源对账 | [仓库](https://github.com/Zeeekrom/parallax-showcase/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/parallax-showcase/film/) |
 | **P9** · Payment Reconciliation Engine | 多渠道付款对账，带 AI 绕不过去的代码级安全闸门 | [仓库](https://github.com/Zeeekrom/payment-reconciliation-engine/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/payment-reconciliation-engine/film/) · [回放](https://agent.evanh.dev/) |
@@ -59,18 +59,18 @@
 #### T 系列 · 技术实验室（[T0](https://github.com/Zeeekrom/t0-tech-lab/blob/main/README.zh-CN.md)）
 | | 方向 | 阶段 | 入口 |
 |:--|:--|:--|:--|
-| **T1** · AI 小实验室 | 小规模复现 AI 论文、开源工作流与想法（下设 `T1.1`–`T1.4` 专项） | 孵化中 | [ai-mini-lab](https://github.com/Zeeekrom/ai-mini-lab/blob/main/README.zh-CN.md) · [T0 总表](https://github.com/Zeeekrom/t0-tech-lab/blob/main/README.zh-CN.md) |
-| **T2** · 自己搭编程智能体 | 按模块逐步重建编程代理循环、审批与子智能体 | 已立项 | [coding-agents-showcase](https://github.com/Zeeekrom/coding-agents-showcase/blob/main/README.zh-CN.md) |
-| **T3** · AI 验证与评估工具 | 独立技术验收与团队就绪度评估 | 基线已验证 | [ai-verification-evaluation-showcase](https://github.com/Zeeekrom/ai-verification-evaluation-showcase/blob/main/README.zh-CN.md) |
+| **T1** · AI 小实验室 | 小规模复现（第 1 条 Byte-level BPE + `T1.1`–`T1.4` 专项） | 第 1 条已完成 | [ai-mini-lab](https://github.com/Zeeekrom/ai-mini-lab/blob/main/README.zh-CN.md) · [T0 总表](https://github.com/Zeeekrom/t0-tech-lab/blob/main/README.zh-CN.md) |
+| **T2** · 自己搭编程智能体 | 五大代理机制拆解 + Pi SDK 模块 01（执行前审批与循环护栏） | 拆解与模块 01 已验证 | [coding-agents-showcase](https://github.com/Zeeekrom/coding-agents-showcase/blob/main/README.zh-CN.md) |
+| **T3** · AI 验证与评估工具 | P9 独立基线验证 + `delivery_audit` 非技术验货原型 | P9 + 验货原型已跑通 | [ai-verification-evaluation-showcase](https://github.com/Zeeekrom/ai-verification-evaluation-showcase/blob/main/README.zh-CN.md) |
 | **T4** · AI 视频实验室 | 用代码渲染项目讲解片（调研 40 个工具，已出 9 支片子） | 在做 | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase/blob/main/README.zh-CN.md) |
-| **T5** · AgentOps & DevOps Lab | 九段智能体工程流水线：隔离测试、跨厂商审查、追踪与回滚 | 在做 | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/README.zh-CN.md) |
-| **T6** · 智能体性能工程 | 不降质前提下的延迟、成本与模型路由受控实验 | 已立项 | [agent-performance-showcase](https://github.com/Zeeekrom/agent-performance-showcase/blob/main/README.zh-CN.md) |
-| **T7** · 个人记忆与情报闭环 | 跨端记忆、只读情报分诊与人审闸门 | 早期原型验证 | [T0 专栏](https://github.com/Zeeekrom/t0-tech-lab/blob/main/README.zh-CN.md#t7--个人记忆与情报闭环) |
+| **T5** · AgentOps & DevOps Lab | 九段工程流水线、只读上下文图谱 v1（本地探索降 33%）与 [5 分钟演示](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/DEMO.zh-CN.md) | 在做 | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/README.zh-CN.md) |
+| **T6** · 智能体性能工程 | 不降质前提下基于 `Inspect AI` 的延迟、成本与路由受控实验 | 方案已定（0 实测） | [agent-performance-showcase](https://github.com/Zeeekrom/agent-performance-showcase/blob/main/README.zh-CN.md) |
+| **T7** · 个人记忆与情报闭环 | 跨端记忆、只读情报分诊与人审闸门 | 早期原型验证 | [personal-memory-radar-showcase](https://github.com/Zeeekrom/personal-memory-radar-showcase/blob/main/README.zh-CN.md) |
 
 #### C 系列 · 代码之外的能力（[C0](https://github.com/Zeeekrom/c0-beyond-code/blob/main/README.zh-CN.md)）
 | | 方向 | 阶段 | 入口 |
 |:--|:--|:--|:--|
-| **C1** · AI 时代的思维方法 | 收录 18 条提问、核查与人机协作方法 | 方法已收，互动课计划中 | [C1](https://github.com/Zeeekrom/c0-beyond-code/blob/main/c1-thinking-methods/README.zh-CN.md) |
+| **C1** · AI 时代的思维方法 | 收录 18 条思维与人机协作方法，含互动设计原则与第 1 课原型方案 | 18 条方法与第 1 课方案 | [C1](https://github.com/Zeeekrom/c0-beyond-code/blob/main/c1-thinking-methods/README.zh-CN.md) |
 | **C2** · AI 雷达 | 一天两次从 94 个信源筛选想法并闭环对接项目 | 雷达与人来挑在用 | [C2](https://github.com/Zeeekrom/c0-beyond-code/blob/main/c2-ai-radar/README.zh-CN.md) |
 
 ---
