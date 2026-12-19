@@ -72,10 +72,10 @@ Three projects, if you only have a few minutes. Each page opens with a 30-second
 | **T1** · AI Mini Lab | Small-scale reproductions (Entry 01: Byte-level BPE + `T1.1`–`T1.4` tracks) | Entry 01 published | [ai-mini-lab](https://github.com/Zeeekrom/ai-mini-lab) · [T0 index](https://github.com/Zeeekrom/t0-tech-lab) |
 | **T2** · Building a Coding Agent | 5-agent teardown + Pi SDK Module 01 (approval gate & loop guard) | Teardown + Module 01 | [coding-agents-showcase](https://github.com/Zeeekrom/coding-agents-showcase) |
 | **T3** · AI Verification & Evaluation | Independent P9 baseline & `delivery_audit` verification prototype | P9 + audit prototype | [ai-verification-evaluation-showcase](https://github.com/Zeeekrom/ai-verification-evaluation-showcase) |
-| **T4** · AI Video Lab | Code-rendered project films (40 open tools surveyed, 9 pieces produced) | In progress | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase) |
+| **T4** · AI Video Lab | Code-rendered project films (40 open tools surveyed, 9 pieces produced) | Paused | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase) |
 | **T5** · AgentOps & DevOps Lab | 9-stage pipeline, v1 context graph (`-33%` local calls) & [5-min demo](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/DEMO.md) | In progress | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase) |
-| **T6** · Agent Performance Engineering | Controlled latency, cost & routing benchmarks with `Inspect AI` | Spec locked (0 runs) | [agent-performance-showcase](https://github.com/Zeeekrom/agent-performance-showcase) |
-| **T7** · Memory & Intelligence Loop | Cross-session memory, read-only triage & human-gated updates | Early prototype | [personal-memory-radar-showcase](https://github.com/Zeeekrom/personal-memory-radar-showcase) |
+| **T6** · Agent Performance Engineering | Controlled latency, cost & routing benchmarks with `Inspect AI` | Round 1: no win yet | [agent-performance-showcase](https://github.com/Zeeekrom/agent-performance-showcase) |
+| **T7** · Memory & Intelligence Loop | Cross-session memory, read-only triage & human-gated updates | Running | [personal-memory-radar-showcase](https://github.com/Zeeekrom/personal-memory-radar-showcase) |
 
 #### C Series · Beyond Code ([C0](https://github.com/Zeeekrom/c0-beyond-code))
 | | Focus | Stage | Links |
