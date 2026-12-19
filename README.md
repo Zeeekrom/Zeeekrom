@@ -15,6 +15,16 @@
 
 I'm Yuxiang (Evan) Huang, based in Hobart. Currently acting CTO at [AIA-Institute](https://aia-institute.org/), IT & Digital Systems Intern at [Strategy&Ops Consultancy](https://strategyandops.net/), studying a Master of Information Technology and Systems at the [University of Tasmania](https://www.utas.edu.au/), and working on LiDAR perception with UTAS Motorsport. Previously I completed four full-time engineering internships (at Qingqiu Technology, [Tencent](https://www.tencent.com/), [Perfect World](https://www.pwrd.com/en/) and [Lilith Games](https://www.lilithgames.com/)) and co-founded two start-ups. Open to AI Engineer, Forward Deployed Engineer (FDE), graduate, part-time and internship roles in Tasmania.
 
+### start here
+
+Three projects, if you only have a few minutes. Each page opens with a 30-second summary: the problem, the result, my part and AI's part, and the limits.
+
+| | The problem | What came out |
+|:--|:--|:--|
+| [**P1 · Rivulet LocalOps**](https://github.com/Zeeekrom/rivulet-localops) | A Tasmanian council has to show which rule it followed and who signed off, even when AI helps sort the requests. | Written rules decide, AI only suggests, a person approves. Of 59 manipulated requests I wrote to attack it, 20 got through at first and none of those 59 do now. Prototype, synthetic requests only. |
+| [**P5 · AgriSentry**](https://github.com/Zeeekrom/agrisentry) | On a small farm, frost and disease risks are spotted late, and nobody can show who decided what. | Every number comes from a rule engine, AI only explains, and a person approves. A Power BI report shows the record. The Power Platform layer is designed, not built yet. Prototype, synthetic data only. |
+| [**T3 · AI Verification & Evaluation**](https://github.com/Zeeekrom/ai-verification-evaluation-showcase) | AI-written code often passes its own tests, because the same misreading ends up in both. | Independent tests, written from a spec I signed off, found 2 defects in my payment project; both are fixed. The tests now catch all 107 bugs planted to check them, up from 104. Tried on one project so far. |
+
 ### experience & products
 
 - **[AIA-Institute](https://aia-institute.org/)** · Acting CTO · 2026 – now — Technical design and build of an AI platform for Australian organisations (pre-release).

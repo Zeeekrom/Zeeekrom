@@ -15,6 +15,16 @@
 
 我是 Evan Huang，在霍巴特。现任 [AIA-Institute](https://aia-institute.org/) 代理 CTO、[Strategy&Ops Consultancy](https://strategyandops.net/) IT & Digital Systems 实习生，在[塔斯马尼亚大学](https://www.utas.edu.au/)读信息技术与系统硕士，并在 UTAS Motorsport 做激光雷达感知。此前完成过四段全职工程实习（清秋科技、[腾讯](https://www.tencent.com/)、[完美世界](https://www.pwrd.com/en/)、[莉莉丝](https://www.lilithgames.com/)）并联合创立过两家创业公司。欢迎塔州的 AI 工程师、前线部署工程师（FDE）、毕业生、兼职与实习机会。
 
+### 先看这三个 · start here
+
+只有几分钟的话，先看这三个项目。每个页面开头都有一张「30 秒看懂」小表：问题、结果、哪些是我做的、哪些是 AI 做的，还有局限。
+
+| | 问题 | 做出了什么 |
+|:--|:--|:--|
+| [**P1 · Rivulet LocalOps**](https://github.com/Zeeekrom/rivulet-localops/blob/main/README.zh-CN.md) | 塔州的议会用 AI 帮忙分拣请求，也得说得清每个决定按的是哪条规则、谁签的字。 | 书面规则做决定，AI 只提建议，人来批准。我自己写了 59 条动过手脚的请求去攻它，一开始漏过 20 条，现在这 59 条都过不去了。原型，只用合成的请求。 |
+| [**P5 · AgriSentry**](https://github.com/Zeeekrom/agrisentry/blob/main/README.zh-CN.md) | 小农场的霜冻和病害风险发现得晚，事后也说不清是谁做的决定。 | 数字全部来自规则引擎，AI 只负责解释，人来批准，记录放在 Power BI 报表里。Power Platform 那一层只设计好，还没搭。原型，只用合成数据。 |
+| [**T3 · AI 验证与评估工具**](https://github.com/Zeeekrom/ai-verification-evaluation-showcase/blob/main/README.zh-CN.md) | AI 写的代码常常能过自己写的测试，因为需求读错了，两边会一起错。 | 按我确认过的规格另写测试，在我的支付项目里查出 2 个缺陷，都修好了。为检验测试故意埋的 107 个 bug，从抓到 104 个变成全部抓到。目前只在一个项目上试过。 |
+
 ### 经历与上线产品
 
 - **[AIA-Institute](https://aia-institute.org/)** · 代理 CTO · 2026 至今 — 面向澳大利亚机构的 AI 平台技术设计与搭建（未公开发布）。
