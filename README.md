@@ -13,7 +13,7 @@
 
 **A model that answers is not a system that runs.** I build and test software other people have to rely on: the rules an AI has to pass, the person who signs, and the record that lets someone check it afterwards.
 
-I'm Evan Huang, based in Hobart. Currently acting CTO at [AIA-Institute](https://aia-institute.org/), IT & Digital Systems Intern at [Strategy&Ops Consultancy](https://strategyandops.net/), studying a Master of Information Technology and Systems at the [University of Tasmania](https://www.utas.edu.au/), and working on LiDAR perception with UTAS Motorsport. Previously I completed four full-time engineering internships (at Qingqiu Technology, [Tencent](https://www.tencent.com/), [Perfect World](https://www.pwrd.com/en/) and [Lilith Games](https://www.lilithgames.com/)) and co-founded two start-ups. Open to AI Engineer, Forward Deployed Engineer (FDE), graduate, part-time and internship roles in Tasmania.
+I'm Evan Huang, based in Hobart. Currently acting CTO at [AIA-Institute](https://aia-institute.org/), IT & Digital Systems Intern at [Strategy&Ops Consultancy](https://strategyandops.net/), and studying a Master of Information Technology and Systems at the [University of Tasmania](https://www.utas.edu.au/). Previously I completed four full-time engineering internships (at Qingqiu Technology, [Tencent](https://www.tencent.com/), [Perfect World](https://www.pwrd.com/en/) and [Lilith Games](https://www.lilithgames.com/)) and co-founded two start-ups. Open to AI Engineer, Forward Deployed Engineer (FDE), graduate, part-time and internship roles in Tasmania.
 
 ### start here
 
@@ -50,7 +50,7 @@ Three projects, if you only have a few minutes. Each page opens with a 30-second
 | **AI & Agent Systems** | LLMs, multi-agent systems, MCP, RAG, guardrails, evals, human-in-the-loop | Qingqiu AI Coding IDE · [Rivulet LocalOps](https://github.com/Zeeekrom/rivulet-localops) · [Payment Reconciliation Engine](https://github.com/Zeeekrom/payment-reconciliation-engine) · [AI Verification & Evaluation](https://github.com/Zeeekrom/ai-verification-evaluation-showcase) |
 | **Software, Cloud & Low-Code** | Python, TypeScript, C#/.NET, FastAPI, React, Next.js, Azure, AWS, Docker, n8n, Power Platform | [Strategy&Ops Consultancy](https://strategyandops.net/) · [LifeOps Atlas](https://github.com/Zeeekrom/lifeops-atlas-showcase) · [AgriSentry](https://github.com/Zeeekrom/agrisentry) · [evanh.dev](https://evanh.dev/) |
 | **Data, Architecture & Delivery** | SQL, PostgreSQL, DuckDB, Power BI, Langfuse, data reconciliation, solution architecture, consulting | [Tencent](https://www.tencent.com/) · [Parallax](https://github.com/Zeeekrom/parallax-showcase) · [AgentOps & DevOps Lab](https://github.com/Zeeekrom/agentops-devops-lab-showcase) |
-| **Simulation & Interactive** | ROS 2, CARLA, LiDAR, Unreal Engine 5, Unity, C++ | UTAS Motorsport ([MotorsportV2](https://github.com/Zeeekrom/MotorsportV2)) · [Cyber Finance City](https://github.com/Zeeekrom/cyber-finance-city) · [Little Red: Sequel](https://github.com/Zeeekrom/little-red-sequel) |
+| **Simulation & Interactive** | Unreal Engine 5, Unity, C++ | [Cyber Finance City](https://github.com/Zeeekrom/cyber-finance-city) · [Little Red: Sequel](https://github.com/Zeeekrom/little-red-sequel) |
 
 ### projects & studies
 

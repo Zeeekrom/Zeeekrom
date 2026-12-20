@@ -13,7 +13,7 @@
 
 **模型能回答一个问题，还不等于一个能用起来的系统。** 我搭建并测试让人放心依赖的软件：AI 要通过的规则、签字拍板的人，以及事后可核对的记录。
 
-我是 Evan Huang，在霍巴特。现任 [AIA-Institute](https://aia-institute.org/) 代理 CTO、[Strategy&Ops Consultancy](https://strategyandops.net/) IT & Digital Systems 实习生，在[塔斯马尼亚大学](https://www.utas.edu.au/)读信息技术与系统硕士，并在 UTAS Motorsport 做激光雷达感知。此前完成过四段全职工程实习（清秋科技、[腾讯](https://www.tencent.com/)、[完美世界](https://www.pwrd.com/en/)、[莉莉丝](https://www.lilithgames.com/)）并联合创立过两家创业公司。欢迎塔州的 AI 工程师、前线部署工程师（FDE）、毕业生、兼职与实习机会。
+我是 Evan Huang，在霍巴特。现任 [AIA-Institute](https://aia-institute.org/) 代理 CTO、[Strategy&Ops Consultancy](https://strategyandops.net/) IT & Digital Systems 实习生，在[塔斯马尼亚大学](https://www.utas.edu.au/)读信息技术与系统硕士。此前完成过四段全职工程实习（清秋科技、[腾讯](https://www.tencent.com/)、[完美世界](https://www.pwrd.com/en/)、[莉莉丝](https://www.lilithgames.com/)）并联合创立过两家创业公司。欢迎塔州的 AI 工程师、前线部署工程师（FDE）、毕业生、兼职与实习机会。
 
 ### 先看这三个 · start here
 
@@ -50,7 +50,7 @@
 | **AI 与智能体系统** | 大模型、多智能体、MCP、RAG、护栏、评测与人工审批闭环 | 清秋 AI 编程 IDE · [Rivulet LocalOps](https://github.com/Zeeekrom/rivulet-localops/blob/main/README.zh-CN.md) · [Payment Reconciliation Engine](https://github.com/Zeeekrom/payment-reconciliation-engine/blob/main/README.zh-CN.md) · [AI 验证与评估工具](https://github.com/Zeeekrom/ai-verification-evaluation-showcase/blob/main/README.zh-CN.md) |
 | **软件、云与低代码** | Python、TypeScript、C#/.NET、FastAPI、React、Next.js、Azure、AWS、Docker、n8n、Power Platform | [Strategy&Ops Consultancy](https://strategyandops.net/) · [LifeOps Atlas](https://github.com/Zeeekrom/lifeops-atlas-showcase/blob/main/README.zh-CN.md) · [AgriSentry](https://github.com/Zeeekrom/agrisentry/blob/main/README.zh-CN.md) · [evanh.dev](https://evanh.dev/zh/) |
 | **数据、架构与交付** | SQL、PostgreSQL、DuckDB、Power BI、Langfuse、数据对账、方案架构与技术咨询 | [腾讯](https://www.tencent.com/) · [Parallax](https://github.com/Zeeekrom/parallax-showcase/blob/main/README.zh-CN.md) · [AgentOps & DevOps Lab](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/README.zh-CN.md) |
-| **仿真与交互技术** | ROS 2、CARLA、激光雷达、Unreal Engine 5、Unity、C++ | UTAS Motorsport（[MotorsportV2](https://github.com/Zeeekrom/MotorsportV2)）· [Cyber Finance City](https://github.com/Zeeekrom/cyber-finance-city/blob/main/README.zh-CN.md) · [Little Red: Sequel](https://github.com/Zeeekrom/little-red-sequel/blob/main/README.zh-CN.md) |
+| **仿真与交互技术** | Unreal Engine 5、Unity、C++ | [Cyber Finance City](https://github.com/Zeeekrom/cyber-finance-city/blob/main/README.zh-CN.md) · [Little Red: Sequel](https://github.com/Zeeekrom/little-red-sequel/blob/main/README.zh-CN.md) |
 
 ### 项目与研究
 
