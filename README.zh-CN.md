@@ -9,6 +9,11 @@
   <a href="README.md">English</a>
 </p>
 
+<p align="center">
+  <a href="https://zeeekrom.github.io/Zeeekrom/film/"><img src="./assets/intro-preview.gif" width="800" alt="我的动画自我介绍，无声预览。点开看完整的 37 秒，有声音。"></a><br>
+  <b><a href="https://zeeekrom.github.io/Zeeekrom/film/">▶ 37 秒认识我</a></b> · 有声音，画面是英文
+</p>
+
 ### 档案 · dossier
 
 **模型能回答一个问题，还不等于一个能用起来的系统。** 我搭建并测试让人放心依赖的软件：AI 要通过的规则、签字拍板的人，以及事后可核对的记录。

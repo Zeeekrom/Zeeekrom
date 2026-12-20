@@ -9,6 +9,11 @@
   <a href="README.zh-CN.md">中文</a>
 </p>
 
+<p align="center">
+  <a href="https://zeeekrom.github.io/Zeeekrom/film/"><img src="./assets/intro-preview.gif" width="800" alt="Short silent preview of my animated introduction. Click to watch all 37 seconds with sound."></a><br>
+  <b><a href="https://zeeekrom.github.io/Zeeekrom/film/">▶ Who I am, in 37 seconds</a></b> · with sound
+</p>
+
 ### dossier
 
 **A model that answers is not a system that runs.** I build and test software other people have to rely on: the rules an AI has to pass, the person who signs, and the record that lets someone check it afterwards.
