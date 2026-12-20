@@ -72,7 +72,7 @@
 | **T1** · AI 小实验室 | 小规模复现（第 1 条 Byte-level BPE + `T1.1`–`T1.4` 专项） | 第 1 条已完成 | [ai-mini-lab](https://github.com/Zeeekrom/ai-mini-lab/blob/main/README.zh-CN.md) · [T0 总表](https://github.com/Zeeekrom/t0-tech-lab/blob/main/README.zh-CN.md) |
 | **T2** · 自己搭编程智能体 | 五大代理机制拆解 + Pi SDK 模块 01（执行前审批与循环护栏） | 拆解与模块 01 已验证 | [coding-agents-showcase](https://github.com/Zeeekrom/coding-agents-showcase/blob/main/README.zh-CN.md) |
 | **T3** · AI 验证与评估工具 | P9 独立基线验证 + `delivery_audit` 非技术验货原型 | P9 + 验货原型已跑通 | [ai-verification-evaluation-showcase](https://github.com/Zeeekrom/ai-verification-evaluation-showcase/blob/main/README.zh-CN.md) |
-| **T4** · AI 视频实验室 | 用代码渲染项目讲解片（调研 40 个工具，已出 9 支片子） | 暂停 | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase/blob/main/README.zh-CN.md) |
+| **T4** · AI 视频实验室 | 用代码渲染项目讲解片（调研 40 个工具，已出 9 支片子） | 在做 | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase/blob/main/README.zh-CN.md) |
 | **T5** · AgentOps & DevOps Lab | 九段工程流水线、只读上下文图谱 v1（本地探索降 33%）与 [5 分钟演示](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/DEMO.zh-CN.md) | 在做 | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/README.zh-CN.md) |
 | **T6** · 智能体性能工程 | 不降质前提下基于 `Inspect AI` 的延迟、成本与路由受控实验 | 首轮：暂无有效优化 | [agent-performance-showcase](https://github.com/Zeeekrom/agent-performance-showcase/blob/main/README.zh-CN.md) |
 | **T7** · 个人记忆与情报闭环 | 跨端记忆、只读情报分诊与人审闸门 | 在跑 | [personal-memory-radar-showcase](https://github.com/Zeeekrom/personal-memory-radar-showcase/blob/main/README.zh-CN.md) |
