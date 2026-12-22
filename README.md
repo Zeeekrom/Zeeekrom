@@ -32,8 +32,8 @@ Three projects, if you only have a few minutes. Each page opens with a 30-second
 
 ### experience & products
 
-- **[AIA-Institute](https://aia-institute.org/)** · Acting CTO · 2026 – now — Technical design and build of an AI platform for Australian organisations (pre-release).
-- **[Strategy&Ops Consultancy](https://strategyandops.net/)** · IT & Digital Systems Intern · 2026 — Platform operations and searchable directory delivery for the [Sustainability Training Institute](https://strategyandops.net/sustainability-training-institute/).
+- **[AIA-Institute](https://aia-institute.org/)** · Acting CTO · Oct 2026 – Jan 2027 — Technical design and build of an AI platform for Australian organisations (pre-release).
+- **[Strategy&Ops Consultancy](https://strategyandops.net/)** · IT & Digital Systems Intern · Sep – Dec 2026 — Platform operations and searchable directory delivery for the [Sustainability Training Institute](https://strategyandops.net/sustainability-training-institute/).
 - **Qingqiu Technology** · Software Engineer Intern · 2025 – 26 — Cursor-style AI coding IDE: Codex & Claude integration, prompt/context management, Node.js workflows and testing.
 - **[Tencent](https://www.tencent.com/)** · Technical Systems Intern · 2025 — Large-scale telemetry & parameter analytics, numerical modelling, Lua prototyping and state-machine testing ([Honor of Kings](https://play.google.com/store/apps/details?id=com.levelinfinite.sgameGlobal&hl=en&gl=AU), [Honor of Kings: World](https://world.qq.com/)).
 - **[Perfect World](https://www.pwrd.com/en/)** · AI Workflow Engineering Intern · 2023 – 24 — Multi-modal asset datasets, LoRA fine-tuning and Jenkins/Unity CI automation ([One Punch Man: World](https://www.gematsu.com/games/one-punch-man-world)).

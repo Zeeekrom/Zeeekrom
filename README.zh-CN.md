@@ -32,8 +32,8 @@
 
 ### 经历与上线产品
 
-- **[AIA-Institute](https://aia-institute.org/)** · 代理 CTO · 2026 至今 — 面向澳大利亚机构的 AI 平台技术设计与搭建（未公开发布）。
-- **[Strategy&Ops Consultancy](https://strategyandops.net/)** · IT & Digital Systems Intern · 2026 — [Sustainability Training Institute](https://strategyandops.net/sustainability-training-institute/) 平台运营与可搜索成员目录上线。
+- **[AIA-Institute](https://aia-institute.org/)** · 代理 CTO · 2026 年 10 月 – 2027 年 1 月 — 面向澳大利亚机构的 AI 平台技术设计与搭建（未公开发布）。
+- **[Strategy&Ops Consultancy](https://strategyandops.net/)** · IT & Digital Systems Intern · 2026 年 9 月 – 12 月 — [Sustainability Training Institute](https://strategyandops.net/sustainability-training-institute/) 平台运营与可搜索成员目录上线。
 - **Qingqiu Technology** · 软件工程实习 · 2025 – 26 — Cursor 式 AI 编程 IDE：Codex 与 Claude 接入、提示词与上下文管理、Node.js 工作流与测试。
 - **[腾讯](https://www.tencent.com/)** · 游戏系统技术实习 · 2025 — 大规模遥测与参数分析、数值建模、Lua 原型与状态机测试（[《王者荣耀》](https://play.google.com/store/apps/details?id=com.levelinfinite.sgameGlobal&hl=en&gl=AU)、[《王者荣耀：世界》](https://world.qq.com/)）。
 - **[完美世界](https://www.pwrd.com/en/)** · AI 工作流工程实习 · 2023 – 24 — 多模态资产数据集、LoRA 微调与 Jenkins/Unity CI 自动化（[《一拳超人：世界》](https://www.gematsu.com/games/one-punch-man-world)）。
