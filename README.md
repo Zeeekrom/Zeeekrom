@@ -18,7 +18,7 @@
 
 **A model that answers is not a system that runs.** I build and test software other people have to rely on: the rules an AI has to pass, the person who signs, and the record that lets someone check it afterwards.
 
-I'm Evan Huang, based in Hobart. Currently acting CTO at [AIA-Institute](https://aia-institute.org/), IT & Digital Systems Intern at [Strategy&Ops Consultancy](https://strategyandops.net/), and studying a Master of Information Technology and Systems at the [University of Tasmania](https://www.utas.edu.au/). Previously I completed four full-time engineering internships (at Qingqiu Technology, [Tencent](https://www.tencent.com/), [Perfect World](https://www.pwrd.com/en/) and [Lilith Games](https://www.lilithgames.com/)) and co-founded two start-ups. Open to AI Engineer, Forward Deployed Engineer (FDE), graduate, part-time and internship roles in Tasmania.
+I'm Evan Huang, based in Hobart. Currently acting CTO at [AIA-Institute](https://aia-institute.org/) and studying a Master of Information Technology and Systems at the [University of Tasmania](https://www.utas.edu.au/). Previously I completed four full-time engineering internships (at Qingqiu Technology, [Tencent](https://www.tencent.com/), [Perfect World](https://www.pwrd.com/en/) and [Lilith Games](https://www.lilithgames.com/)) and co-founded two start-ups. Open to AI Engineer, Forward Deployed Engineer (FDE), graduate, part-time and internship roles in Tasmania.
 
 ### start here
 

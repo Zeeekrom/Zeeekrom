@@ -18,7 +18,7 @@
 
 **模型能回答一个问题，还不等于一个能用起来的系统。** 我搭建并测试让人放心依赖的软件：AI 要通过的规则、签字拍板的人，以及事后可核对的记录。
 
-我是 Evan Huang，在霍巴特。现任 [AIA-Institute](https://aia-institute.org/) 代理 CTO、[Strategy&Ops Consultancy](https://strategyandops.net/) IT & Digital Systems 实习生，在[塔斯马尼亚大学](https://www.utas.edu.au/)读信息技术与系统硕士。此前完成过四段全职工程实习（清秋科技、[腾讯](https://www.tencent.com/)、[完美世界](https://www.pwrd.com/en/)、[莉莉丝](https://www.lilithgames.com/)）并联合创立过两家创业公司。欢迎塔州的 AI 工程师、前线部署工程师（FDE）、毕业生、兼职与实习机会。
+我是 Evan Huang，在霍巴特。现任 [AIA-Institute](https://aia-institute.org/) 代理 CTO，在[塔斯马尼亚大学](https://www.utas.edu.au/)读信息技术与系统硕士。此前完成过四段全职工程实习（清秋科技、[腾讯](https://www.tencent.com/)、[完美世界](https://www.pwrd.com/en/)、[莉莉丝](https://www.lilithgames.com/)）并联合创立过两家创业公司。欢迎塔州的 AI 工程师、前线部署工程师（FDE）、毕业生、兼职与实习机会。
 
 ### 先看这三个 · start here
 
