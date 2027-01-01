@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/holographic-foil.svg" width="100%" alt="Evan Huang — AI 与前线部署工程师（FDE）。AI 与智能体系统、软件云与低代码、数据架构与交付。">
+  <img src="./assets/holographic-foil.svg" width="100%" alt="Evan Huang，AI 与前线部署工程师（FDE），在澳大利亚，正在找工作，远程或现场都可以。插图：我的头像，一只穿小羊连体衣的独眼外星人。右边是六项能力，和下面的能力表一样。">
 </p>
 
 <p align="center">
@@ -40,18 +40,43 @@
 
 **模型能回答一个问题，还不等于一个能用起来的系统。** 我搭建并测试让人放心依赖的软件：AI 要通过的规则、签字拍板的人，以及事后可核对的记录。
 
-我是 Evan Huang，在霍巴特。现任 [AIA-Institute](https://aia-institute.org/) 代理 CTO，在[塔斯马尼亚大学](https://www.utas.edu.au/)读信息技术与系统硕士。此前完成过四段全职工程实习（清秋科技、[腾讯](https://www.tencent.com/)、[完美世界](https://www.pwrd.com/en/)、[莉莉丝](https://www.lilithgames.com/)）并联合创立过两家创业公司。欢迎塔州的 AI 工程师、前线部署工程师（FDE）、毕业生、兼职与实习机会。
+我是 Evan Huang，在塔斯马尼亚（澳大利亚）。现任 [AIA-Institute](https://aia-institute.org/) 代理 CTO，在[塔斯马尼亚大学](https://www.utas.edu.au/)读信息技术与系统硕士。此前完成过四段全职工程实习（清秋科技、[腾讯](https://www.tencent.com/)、[完美世界](https://www.pwrd.com/en/)、[莉莉丝](https://www.lilithgames.com/)）并联合创立过两家创业公司。欢迎 AI 工程师、前线部署工程师（FDE）、毕业生、兼职与实习机会。
 
-### 经历与上线产品
+### 经历与上线产品 · 5 亿+ 全球游戏玩家
 
-- **[AIA-Institute](https://aia-institute.org/)** · 代理 CTO · 2026 年 10 月 – 2027 年 1 月 — 接手全部技术工作，把一套写好但还没实现的方法做成研究院的第一个产品：从开第一个账号，到在 AWS 悉尼区跑起来的测试版，按计划的日期冻结。Claude Code 做主力工程智能体，规矩由我定，有约 60 轮独立复测和 1,200 多个自动化测试把关。还写了操作手册并演练过交接，创始人不靠我也能出报告。
-- **[Strategy&Ops Consultancy](https://strategyandops.net/)** · IT & Digital Systems Intern · 2026 年 9 月 – 12 月 — [Sustainability Training Institute](https://strategyandops.net/sustainability-training-institute/) 平台运营与可搜索成员目录上线。
-- **Qingqiu Technology** · 软件工程实习 · 2025 – 26 — Cursor 式 AI 编程 IDE：Codex 与 Claude 接入、提示词与上下文管理、Node.js 工作流与测试。
-- **[腾讯](https://www.tencent.com/)** · 游戏系统技术实习 · 2025 — 大规模遥测与参数分析、数值建模、Lua 原型与状态机测试（[《王者荣耀》](https://play.google.com/store/apps/details?id=com.levelinfinite.sgameGlobal&hl=en&gl=AU)、[《王者荣耀：世界》](https://world.qq.com/)）。
-- **Malou Media**（创业） · 联合创始人、招聘经理 · 2024 – 25 — 一个人负责 20 人团队的招聘和入职：筛了 300 多位候选人，把招聘流程标准化，用定期报表跟踪候选人来源、转化率和到岗周期。
-- **[完美世界](https://www.pwrd.com/en/)** · AI 工作流工程实习 · 2023 – 24 — 多模态资产数据集、LoRA 微调与 Jenkins/Unity CI 自动化（[《一拳超人：世界》](https://www.gematsu.com/games/one-punch-man-world)）。
-- **AR Platform**（创业） · 联合创始人、技术负责人 · 2023 – 24 — 面向 LBS AR 应用的 2D 到 3D 自动化多模态内容管线。
-- **[莉莉丝](https://www.lilithgames.com/)** · AI 工作流工程实习 · 2023 — Python/C# 批处理自动化、LoRA 微调与多工具生成管线及团队赋能（[《剑与远征：启程》](https://play.google.com/store/apps/details?id=com.farlightgames.igame.gp&hl=en&gl=AU)、[《剑与远征》](https://play.google.com/store/apps/details?id=com.lilithgame.hgame.gp&hl=en&gl=AU)、[《万国觉醒》](https://play.google.com/store/apps/details?id=com.lilithgame.roc.gp&hl=en&gl=AU)）。
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://aia-institute.org/"><img src="./assets/experience/aia.webp" width="176" alt="AIA-Institute"></a><br><b>代理 CTO</b><br><sub>2026 年 10 月 – 2027 年 1 月</sub></td>
+<td align="center" valign="top" width="25%"><a href="https://strategyandops.net/"><img src="./assets/experience/strategy-ops.webp" width="176" alt="Strategy&amp;Ops Consultancy"></a><br><b>IT &amp; Digital Systems Intern</b><br><sub>2026 年 9 月 – 12 月</sub></td>
+<td align="center" valign="top" width="25%"><img src="./assets/experience/qingqiu.webp" width="176" alt="清秋科技"><br><b>软件工程实习</b><br><sub>2025 – 26</sub></td>
+<td align="center" valign="top" width="25%"><a href="https://www.tencent.com/"><img src="./assets/experience/tencent.webp" width="176" alt="腾讯"></a><br><b>游戏系统技术实习</b><br><sub>2025</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><img src="./assets/experience/malou.webp" width="176" alt="Malou Media（创业）"><br><b>联合创始人、招聘经理</b><br><sub>2024 – 25</sub></td>
+<td align="center" valign="top" width="25%"><a href="https://www.pwrd.com/en/"><img src="./assets/experience/perfect-world.webp" width="176" alt="完美世界"></a><br><b>AI 工作流工程实习</b><br><sub>2023 – 24</sub></td>
+<td align="center" valign="top" width="25%"><img src="./assets/experience/ar-platform.webp" width="176" alt="AR Platform（创业）"><br><b>联合创始人、技术负责人</b><br><sub>2023 – 24</sub></td>
+<td align="center" valign="top" width="25%"><a href="https://www.lilithgames.com/"><img src="./assets/experience/lilith.webp" width="176" alt="莉莉丝"></a><br><b>AI 工作流工程实习</b><br><sub>2023</sub></td>
+</tr>
+<tr>
+<td colspan="4" align="center"><sub>我参与的产品</sub><br><a href="https://play.google.com/store/apps/details?id=com.levelinfinite.sgameGlobal&amp;hl=en&amp;gl=AU"><img src="./assets/experience/honor-of-kings.webp" width="60" alt="《王者荣耀》" title="《王者荣耀》"></a>&nbsp;<a href="https://play.google.com/store/apps/details?id=com.lilithgame.roc.gp&amp;hl=en&amp;gl=AU"><img src="./assets/experience/rise-of-kingdoms.webp" width="60" alt="《万国觉醒》" title="《万国觉醒》"></a>&nbsp;<a href="https://play.google.com/store/apps/details?id=com.lilithgame.hgame.gp&amp;hl=en&amp;gl=AU"><img src="./assets/experience/afk-arena.webp" width="60" alt="《剑与远征》" title="《剑与远征》"></a>&nbsp;<a href="https://play.google.com/store/apps/details?id=com.farlightgames.igame.gp&amp;hl=en&amp;gl=AU"><img src="./assets/experience/afk-journey.webp" width="60" alt="《剑与远征：启程》" title="《剑与远征：启程》"></a>&nbsp;<a href="https://www.gematsu.com/games/one-punch-man-world"><img src="./assets/experience/one-punch-man-world.webp" width="60" alt="《一拳超人：世界》" title="《一拳超人：世界》"></a>&nbsp;<a href="https://world.qq.com/"><img src="./assets/experience/honor-of-kings-world.webp" width="60" alt="《王者荣耀：世界》" title="《王者荣耀：世界》"></a></td>
+</tr>
+</table>
+
+<details>
+<summary><b>每段做了什么</b></summary>
+
+- **[AIA-Institute](https://aia-institute.org/)** · 代理 CTO · 2026 年 10 月 – 2027 年 1 月 — 接手全部技术工作，把一套写好但还没实现的方法做成研究院的第一个产品，按计划的日期冻结。有约 60 轮独立复测和 1,200 多个自动化测试把关。还写了操作手册，创始人不靠我也能出报告。
+- **[Strategy&Ops Consultancy](https://strategyandops.net/)** · IT & Digital Systems Intern · 2026 年 9 月 – 12 月 — 维护培训平台，并上线了一个可以搜索的成员目录（<a href="https://strategyandops.net/sustainability-training-institute/">Sustainability Training Institute</a>）。
+- **清秋科技** · 软件工程实习 · 2025 – 26 — 做一个 AI 编程工具：把 Codex 和 Claude 接进去，管好提示词和上下文，写工作流和测试。
+- **[腾讯](https://www.tencent.com/)** · 游戏系统技术实习 · 2025 — 分析大量游戏数据，给数值建模，写玩法原型并测试。
+- **Malou Media（创业）** · 联合创始人、招聘经理 · 2024 – 25 — 一个人负责 20 人团队的招聘和入职：筛了 300 多位候选人，把招聘流程标准化。
+- **[完美世界](https://www.pwrd.com/en/)** · AI 工作流工程实习 · 2023 – 24 — 整理训练 AI 用的素材，微调模型，把游戏的构建流程做成自动的。
+- **AR Platform（创业）** · 联合创始人、技术负责人 · 2023 – 24 — 做了一套自动流程，把平面素材变成 3D 内容，用在按地点触发的 AR 应用里。
+- **[莉莉丝](https://www.lilithgames.com/)** · AI 工作流工程实习 · 2023 — 写脚本批量处理重复的活，微调模型，搭好用 AI 出素材的流程，并教团队用。
+
+</details>
+
+<sub>游戏玩家数是三家发行商自己公布的数字相加。标志和图标归各自的权利人所有，只说明我在哪里做过事，不代表他们为我背书。</sub>
 
 **论文发表**：合著两篇 ACM 论文，分别为[元宇宙金融教育](https://dl.acm.org/doi/10.1145/3802133.3802247)（2026）与[随机森林预测学生表现](https://dl.acm.org/doi/10.1145/3732299.3732326)（2025）。
 
@@ -59,13 +84,13 @@
 
 | [**P0 · 项目作品集**](https://github.com/Zeeekrom/p0-projects/blob/main/README.zh-CN.md) | [**T0 · 技术实验室**](https://github.com/Zeeekrom/t0-tech-lab/blob/main/README.zh-CN.md) | [**C0 · 代码之外的能力**](https://github.com/Zeeekrom/c0-beyond-code/blob/main/README.zh-CN.md) |
 |:--|:--|:--|
-| 从实际需求出发做的系统，多数来自塔州：解决什么问题、做到哪一步、在哪里看。 | 一次弄懂一项技术：先用，再拆开，自己重做一小块，比一比。 | 怎么提问、答案信几分、看到的好东西怎么用起来。 |
+| 从实际需求出发做的系统：解决什么问题、做到哪一步、在哪里看。 | 一次弄懂一项技术：先用，再拆开，自己重做一小块，比一比。 | 怎么提问、答案信几分、看到的好东西怎么用起来。 |
 
 ### 能力 · abilities
 
 | 能力 | 能做什么，用什么做 | 在哪用过 |
 |:--|:--|:--|
-| **AI 与智能体** | 让 AI 干活，但划好边界，关键的一步由人点头。<br>大模型（LLM）、AI 智能体、多智能体、MCP、RAG、提示词、护栏、评测、人工审批 | [AIA-Institute](https://aia-institute.org/) · 清秋 AI 编程 IDE · [Rivulet LocalOps](https://github.com/Zeeekrom/rivulet-localops/blob/main/README.zh-CN.md) · [Payment Reconciliation Engine](https://github.com/Zeeekrom/payment-reconciliation-engine/blob/main/README.zh-CN.md) · [AI 验证与评估工具](https://github.com/Zeeekrom/ai-verification-evaluation-showcase/blob/main/README.zh-CN.md) · [AgentOps & DevOps Lab](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/README.zh-CN.md) |
+| **AI 与智能体** | 做守规矩的 AI 工具：边界划清楚，关键的一步由人点头。<br>大模型（LLM）、AI 智能体、多智能体、MCP、RAG、提示词、护栏、评测、人工审批 | [AIA-Institute](https://aia-institute.org/) · 清秋 AI 编程 IDE · [Rivulet LocalOps](https://github.com/Zeeekrom/rivulet-localops/blob/main/README.zh-CN.md) · [Payment Reconciliation Engine](https://github.com/Zeeekrom/payment-reconciliation-engine/blob/main/README.zh-CN.md) · [AI 验证与评估工具](https://github.com/Zeeekrom/ai-verification-evaluation-showcase/blob/main/README.zh-CN.md) · [AgentOps & DevOps Lab](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/README.zh-CN.md) |
 | **软件与应用** | 做出能用的东西：网页、后台、手机 App。<br>Python、TypeScript、Java（Android）、C#/.NET、FastAPI、React、Next.js、Node.js | [LifeOps Atlas](https://github.com/Zeeekrom/lifeops-atlas-showcase/blob/main/README.zh-CN.md) · [AgriSentry](https://github.com/Zeeekrom/agrisentry/blob/main/README.zh-CN.md) · [evanh.dev](https://evanh.dev/zh/) · [硬件 AI 逆向](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase/blob/main/README.zh-CN.md) |
 | **自动化、低代码与云** | 把重复的活串起来自动跑；改动先过检查再上线，出了错能退回去。<br>n8n、Langflow、Langfuse、Power Platform（只做了设计）、Azure、AWS、Docker、CI/CD、基础设施即代码（IaC）、自动化测试 | [AIA-Institute](https://aia-institute.org/) · [AgentOps & DevOps Lab](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/README.zh-CN.md) · [Rivulet LocalOps](https://github.com/Zeeekrom/rivulet-localops/blob/main/README.zh-CN.md) · [Payment Reconciliation Engine](https://github.com/Zeeekrom/payment-reconciliation-engine/blob/main/README.zh-CN.md) · [AgriSentry](https://github.com/Zeeekrom/agrisentry/blob/main/README.zh-CN.md) |
 | **数据** | 把几处对不上的数据对清楚，说得出差在哪。<br>SQL、PostgreSQL、DuckDB、Power BI、ETL、数据质量、数据对账 | [腾讯](https://www.tencent.com/) · [Parallax](https://github.com/Zeeekrom/parallax-showcase/blob/main/README.zh-CN.md) · [LifeOps Atlas](https://github.com/Zeeekrom/lifeops-atlas-showcase/blob/main/README.zh-CN.md) · [AgriSentry](https://github.com/Zeeekrom/agrisentry/blob/main/README.zh-CN.md) |
@@ -80,9 +105,9 @@
 | **P1** · Rivulet LocalOps | 居民向议会报一个问题，比如垃圾桶满了：AI 帮忙分类，怎么处理按写好的规章定，最后由人签字。我备了 59 条动过手脚的请求去骗它，一开始混过去 20 条，现在这 59 条都过不了。只用编造的请求试过。 | [仓库](https://github.com/Zeeekrom/rivulet-localops/blob/main/README.zh-CN.md) · [短片](https://zeeekrom.github.io/rivulet-localops/film/) · [回放](https://rivulet.evanh.dev/zh/) |
 | **P3** · LifeOps Atlas | 日程、联系人、要跟进的事和机会都放在一处，每天出一份报告，开头先说该看哪几件。AI 能读、能起草；改记录、发消息只能我自己来。我自己在用。 | [仓库](https://github.com/Zeeekrom/lifeops-atlas-showcase/blob/main/README.zh-CN.md) · [短片](https://zeeekrom.github.io/lifeops-atlas-showcase/video/) · [回放](https://lifeops.evanh.dev/zh/) |
 | **P5** · AgriSentry | 小农场的霜冻和病害常常发现得晚。它按固定规则算出风险、发出提醒，AI 讲清楚为什么，也能看叶片照片给建议；要动手的事得有人批准。用的是模拟数据，手机应用还没做。 | [仓库](https://github.com/Zeeekrom/agrisentry/blob/main/README.zh-CN.md) · [短片](https://zeeekrom.github.io/agrisentry/film/) |
-| **P6** · Tasmania Student Notes | 给塔州学生看的刊物，每条消息都写明来源，由人看过才发，已经出了三期。网站有七种语言（预览版）；让四个 AI 分工查、写、核对，还在试。 | [仓库](https://github.com/Zeeekrom/tasmania-student-notes-showcase/blob/main/README.zh-CN.md) · [网站](https://tas-stu-notes-preview.azurewebsites.net/) · [领英主页](https://www.linkedin.com/company/144045910/) |
+| **P6** · Tasmania Student Notes | 给塔斯马尼亚（澳大利亚）学生看的刊物，每条消息都写明来源，由人看过才发，已经出了三期。网站有七种语言（预览版）；让四个 AI 分工查、写、核对，还在试。 | [仓库](https://github.com/Zeeekrom/tasmania-student-notes-showcase/blob/main/README.zh-CN.md) · [网站](https://tas-stu-notes-preview.azurewebsites.net/) · [领英主页](https://www.linkedin.com/company/144045910/) |
 | **P7** · Evan.H Portfolio | 我的个人网站，中英文都有。角落里有一个会说话的 AI 导览（英文），边翻页边讲，也能回答问题，只照网站上写的内容答。 | [仓库](https://github.com/Zeeekrom/evan-huang-portfolio/blob/main/README.zh-CN.md) · [evanh.dev](https://evanh.dev/zh/) |
-| **P8** · Parallax | 塔州的地址，议会和州政府各公开一份，没人公布过两份差多少。这里把 Launceston 的 3.6 万多个地址逐个对了一遍：88% 完全一样，不一样的每一处都归了类。 | [仓库](https://github.com/Zeeekrom/parallax-showcase/blob/main/README.zh-CN.md) · [短片](https://zeeekrom.github.io/parallax-showcase/film/) |
+| **P8** · Parallax | 塔斯马尼亚（澳大利亚）的地址，议会和州政府各公开一份，没人公布过两份差多少。这里把 Launceston 的 3.6 万多个地址逐个对了一遍：88% 完全一样，不一样的每一处都归了类。 | [仓库](https://github.com/Zeeekrom/parallax-showcase/blob/main/README.zh-CN.md) · [短片](https://zeeekrom.github.io/parallax-showcase/film/) |
 | **P9** · Payment Reconciliation Engine | 通过几家支付公司收款，各家的报告常常对不上。它按固定规则定下每笔钱到底收没收到，互相矛盾的交给人；AI 只能帮忙查和解释，改不了结果。支付渠道是模拟的。 | [仓库](https://github.com/Zeeekrom/payment-reconciliation-engine/blob/main/README.zh-CN.md) · [短片](https://zeeekrom.github.io/payment-reconciliation-engine/film/) · [回放](https://agent.evanh.dev/zh/) |
 | Cyber Finance City | 走进一座 3D 城市学金融：八个机器人各出一道题，随时可以问 AI 导师。本科毕业设计。 | [仓库](https://github.com/Zeeekrom/cyber-finance-city/blob/main/README.zh-CN.md) · [短片](https://zeeekrom.github.io/cyber-finance-city/film/) |
 | Little Red: Sequel | 一个能玩的游戏 Demo：童话书写好了小红帽会被狼吃掉，这一次她不照着走。专科毕业设计，一个人做了大约三个月。 | [仓库](https://github.com/Zeeekrom/little-red-sequel/blob/main/README.zh-CN.md) · [短片](https://zeeekrom.github.io/little-red-sequel/film/) |
@@ -95,7 +120,7 @@
 | **T1.3** · 硬件 AI 逆向 | 一个手机 App，管我的眼镜、耳机和手环。别人说话，镜片上出字幕和翻译；按一下，出 AI 的回答；不戴眼镜，就念到耳朵里。 | 原型 | [仓库](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase/blob/main/README.zh-CN.md) · [短片](https://zeeekrom.github.io/ar-glasses-ai-reverse-showcase/film/) |
 | **T2** · 自己搭编程智能体 | AI 替人写代码时，什么时候该停下来问一声？我拆开五个现成的工具看它们怎么做，再自己做出第一块（模块 01）：危险动作先批准。试的时候，没加的那个把不该动的文件盖掉了，加了的拦住了。还没接真的 AI 模型试。 | 模块 01 已验证 | [仓库](https://github.com/Zeeekrom/coding-agents-showcase/blob/main/README.zh-CN.md) |
 | **T3** · AI 验证与评估工具 | AI 写的代码常常能过自己写的测试，因为要求读错了，两边会一起错。这里的测试另外写，只照我确认过的要求来，再出一张不懂代码也看得懂的验货单：可接收、有条件接收、暂缓收货。在我的支付项目里查出 2 个问题，都修好了。 | 验货原型已跑通 | [仓库](https://github.com/Zeeekrom/ai-verification-evaluation-showcase/blob/main/README.zh-CN.md) |
-| **T4** · AI 视频实验室 | 不想读文档的人，花几分钟看片子就能懂一个项目。我让 AI 把片子写成代码，一帧一帧画出来，画面上的字和数字才准。已经发布 15 件作品。 | 在做 | [仓库](https://github.com/Zeeekrom/ai-video-showcase/blob/main/README.zh-CN.md) |
+| **T4** · AI 视频实验室 | 不想读文档的人，花几分钟看片子就能懂一个项目。片子是用代码写的，一帧一帧画出来，画面上的字和数字才准。已经发布 15 件作品。 | 在做 | [仓库](https://github.com/Zeeekrom/ai-video-showcase/blob/main/README.zh-CN.md) |
 | **T5** · AgentOps & DevOps Lab | 让几家公司的 AI 像员工一样干活：从一块看板上领活，写的那个不检查自己，换一家的 AI 来查，最后我点头。演练时上线一个故意做坏的版本，55 秒就自动退了回去。 | 在做 | [仓库](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/README.zh-CN.md) · [短片](https://zeeekrom.github.io/agentops-devops-lab-showcase/film/) |
 | **T6** · 智能体性能工程 | 让 AI 更快、更省的办法很多，哪个真有用？我挑三种常见的认真量了一遍，没有一种能证明有效：约 97% 的时间花在模型自己想和写上，改别的地方帮不上多少。 | 首轮：暂无有效优化 | [仓库](https://github.com/Zeeekrom/agent-performance-showcase/blob/main/README.zh-CN.md) |
 | **T7** · 个人记忆与情报闭环 | 每天的 AI 新闻，读完就忘。它把新消息和我手上的项目对一遍，列出哪一条能用在哪里；我点了头的，才记进那个项目的待办。 | 在跑 | [仓库](https://github.com/Zeeekrom/personal-memory-radar-showcase/blob/main/README.zh-CN.md) · [短片](https://zeeekrom.github.io/personal-memory-radar-showcase/film/) · [技术讲解](https://zeeekrom.github.io/personal-memory-radar-showcase/walkthrough/) |
