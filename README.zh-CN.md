@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/holographic-foil.svg" width="100%" alt="Evan Huang，AI 与前线部署工程师（FDE），在澳大利亚，正在找工作，远程或现场都可以。插图：我的头像，一只穿小羊连体衣的独眼外星人。右边是六项能力，和下面的能力表一样。">
+  <img src="./assets/holographic-foil.svg" width="100%" alt="Evan Huang，AI 与前线部署工程师（FDE），在澳大利亚，正在找工作，远程或现场都可以。插图：我的卡通头像。右边是六项能力，和下面的能力表一样。">
 </p>
 
 <p align="center">
@@ -135,4 +135,4 @@ T1 下面还有几个在试的小项目，都列在 [T0](https://github.com/Zeee
 
 ---
 
-<sub>© 2026 Evan Huang，保留所有权利，见 [LICENSE](LICENSE)。未经书面许可，不得复制、抓取或用于训练、评估 AI 模型；欢迎分享链接。卡片模板改自 [awesome-github-profile (Holographic Foil)](https://github.com/beydemirfurkan/awesome-github-profile/tree/main/templates/09-avant-garde/holographic-foil)（[MIT](assets/THIRD-PARTY-LICENSE.txt)）。</sub>
+<sub>© 2026 Evan Huang，保留所有权利，见 [LICENSE](LICENSE)。未经书面许可，不得复制、抓取或用于训练、评估 AI 模型；欢迎分享链接。卡片里的插图由 AI 生成，模板改自 [awesome-github-profile (Holographic Foil)](https://github.com/beydemirfurkan/awesome-github-profile/tree/main/templates/09-avant-garde/holographic-foil)（[MIT](assets/THIRD-PARTY-LICENSE.txt)）。</sub>

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/holographic-foil.svg" width="100%" alt="Evan Huang, AI &amp; Forward Deployed Engineer in Australia, open to work, remote or on-site. Picture: my avatar, a one-eyed alien in a goat suit. On the right, six abilities, the same as in the table below.">
+  <img src="./assets/holographic-foil.svg" width="100%" alt="Evan Huang, AI &amp; Forward Deployed Engineer in Australia, open to work, remote or on-site. Picture: a cartoon portrait of me. On the right, six abilities, the same as in the table below.">
 </p>
 
 <p align="center">
@@ -135,4 +135,4 @@ T1 has a few more small projects being tried out, all listed in [T0](https://git
 
 ---
 
-<sub>© 2026 Evan Huang. All rights reserved; see [LICENSE](LICENSE). Not to be copied, scraped or used to train or evaluate AI models without written permission; sharing links is welcome. The card template is adapted from [awesome-github-profile (Holographic Foil)](https://github.com/beydemirfurkan/awesome-github-profile/tree/main/templates/09-avant-garde/holographic-foil) ([MIT](assets/THIRD-PARTY-LICENSE.txt)).</sub>
+<sub>© 2026 Evan Huang. All rights reserved; see [LICENSE](LICENSE). Not to be copied, scraped or used to train or evaluate AI models without written permission; sharing links is welcome. The illustration on the card is AI-generated; the template is adapted from [awesome-github-profile (Holographic Foil)](https://github.com/beydemirfurkan/awesome-github-profile/tree/main/templates/09-avant-garde/holographic-foil) ([MIT](assets/THIRD-PARTY-LICENSE.txt)).</sub>
