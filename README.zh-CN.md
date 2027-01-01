@@ -48,6 +48,7 @@
 - **[Strategy&Ops Consultancy](https://strategyandops.net/)** · IT & Digital Systems Intern · 2026 年 9 月 – 12 月 — [Sustainability Training Institute](https://strategyandops.net/sustainability-training-institute/) 平台运营与可搜索成员目录上线。
 - **Qingqiu Technology** · 软件工程实习 · 2025 – 26 — Cursor 式 AI 编程 IDE：Codex 与 Claude 接入、提示词与上下文管理、Node.js 工作流与测试。
 - **[腾讯](https://www.tencent.com/)** · 游戏系统技术实习 · 2025 — 大规模遥测与参数分析、数值建模、Lua 原型与状态机测试（[《王者荣耀》](https://play.google.com/store/apps/details?id=com.levelinfinite.sgameGlobal&hl=en&gl=AU)、[《王者荣耀：世界》](https://world.qq.com/)）。
+- **Malou Media**（创业） · 联合创始人、招聘经理 · 2024 – 25 — 一个人负责 20 人团队的招聘和入职：筛了 300 多位候选人，把招聘流程标准化，用定期报表跟踪候选人来源、转化率和到岗周期。
 - **[完美世界](https://www.pwrd.com/en/)** · AI 工作流工程实习 · 2023 – 24 — 多模态资产数据集、LoRA 微调与 Jenkins/Unity CI 自动化（[《一拳超人：世界》](https://www.gematsu.com/games/one-punch-man-world)）。
 - **AR Platform**（创业） · 联合创始人、技术负责人 · 2023 – 24 — 面向 LBS AR 应用的 2D 到 3D 自动化多模态内容管线。
 - **[莉莉丝](https://www.lilithgames.com/)** · AI 工作流工程实习 · 2023 — Python/C# 批处理自动化、LoRA 微调与多工具生成管线及团队赋能（[《剑与远征：启程》](https://play.google.com/store/apps/details?id=com.farlightgames.igame.gp&hl=en&gl=AU)、[《剑与远征》](https://play.google.com/store/apps/details?id=com.lilithgame.hgame.gp&hl=en&gl=AU)、[《万国觉醒》](https://play.google.com/store/apps/details?id=com.lilithgame.roc.gp&hl=en&gl=AU)）。
