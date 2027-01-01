@@ -14,6 +14,28 @@
   <b><a href="https://zeeekrom.github.io/Zeeekrom/film/">▶ Who I am, in 37 seconds</a></b> · with sound
 </p>
 
+### project films
+
+Click a picture to watch. All in English.
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://zeeekrom.github.io/rivulet-localops/film/"><img src="./assets/films/p1.jpg" alt="Rivulet LocalOps film cover, 3:43"></a><br><b>P1 · Rivulet LocalOps</b><br>Rules decide, a person signs</td>
+<td align="center" width="33%"><a href="https://zeeekrom.github.io/lifeops-atlas-showcase/video/"><img src="./assets/films/p3.jpg" alt="LifeOps Atlas film cover, 1:34"></a><br><b>P3 · LifeOps Atlas</b><br>Schedule, people and openings in one place</td>
+<td align="center" width="33%"><a href="https://zeeekrom.github.io/agrisentry/film/"><img src="./assets/films/p5.jpg" alt="AgriSentry film cover, 2:37"></a><br><b>P5 · AgriSentry</b><br>Farm risks early, a person approves</td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="https://zeeekrom.github.io/parallax-showcase/film/"><img src="./assets/films/p8.jpg" alt="Parallax film cover, 0:54"></a><br><b>P8 · Parallax</b><br>How far two address records differ</td>
+<td align="center" width="33%"><a href="https://zeeekrom.github.io/payment-reconciliation-engine/film/"><img src="./assets/films/p9.jpg" alt="Payment Reconciliation Engine film cover, 3:57"></a><br><b>P9 · Payment Reconciliation Engine</b><br>It passed every check, and was still wrong</td>
+<td align="center" width="33%"><a href="https://zeeekrom.github.io/ai-mini-lab/film/"><img src="./assets/films/t1.jpg" alt="AI Mini Lab film cover, 0:47"></a><br><b>T1 · AI Mini Lab</b><br>Good things, rebuilt small</td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="https://zeeekrom.github.io/ar-glasses-ai-reverse-showcase/film/"><img src="./assets/films/t1-3.jpg" alt="Hardware AI Reverse film cover, 1:38"></a><br><b>T1.3 · Hardware AI Reverse</b><br>One app for glasses, earphones and band</td>
+<td align="center" width="33%"><a href="https://zeeekrom.github.io/agentops-devops-lab-showcase/film/"><img src="./assets/films/t5.jpg" alt="AgentOps &amp; DevOps Lab film cover, 1:40"></a><br><b>T5 · AgentOps &amp; DevOps Lab</b><br>AI agents work, I have the last word</td>
+<td align="center" width="33%"><a href="https://zeeekrom.github.io/personal-memory-radar-showcase/film/"><img src="./assets/films/t7.jpg" alt="Memory &amp; Intelligence Loop film cover, 1:27"></a><br><b>T7 · Memory &amp; Intelligence Loop</b><br>The day’s news, turned into my to-dos</td>
+</tr>
+</table>
+
 ### dossier
 
 **A model that answers is not a system that runs.** I build and test software other people have to rely on: the rules an AI has to pass, the person who signs, and the record that lets someone check it afterwards.
@@ -74,13 +96,13 @@ Three projects, if you only have a few minutes. Each page opens with a 30-second
 #### T Series · Technology Labs ([T0](https://github.com/Zeeekrom/t0-tech-lab))
 | | Focus | Stage | Links |
 |:--|:--|:--|:--|
-| **T1** · AI Mini Lab | Small-scale reproductions (Entry 01: Byte-level BPE + `T1.1`–`T1.4` tracks) | Entry 01 published | [ai-mini-lab](https://github.com/Zeeekrom/ai-mini-lab) · [T0 index](https://github.com/Zeeekrom/t0-tech-lab) |
+| **T1** · AI Mini Lab | Small-scale reproductions (Entry 01: Byte-level BPE + `T1.1`–`T1.4` tracks) | Entry 01 published | [ai-mini-lab](https://github.com/Zeeekrom/ai-mini-lab) · [film](https://zeeekrom.github.io/ai-mini-lab/film/) · [T0 index](https://github.com/Zeeekrom/t0-tech-lab) |
 | **T2** · Building a Coding Agent | 5-agent teardown + Pi SDK Module 01 (approval gate & loop guard) | Teardown + Module 01 | [coding-agents-showcase](https://github.com/Zeeekrom/coding-agents-showcase) |
 | **T3** · AI Verification & Evaluation | Independent P9 baseline & `delivery_audit` verification prototype | P9 + audit prototype | [ai-verification-evaluation-showcase](https://github.com/Zeeekrom/ai-verification-evaluation-showcase) |
-| **T4** · AI Video Lab | Code-rendered project films (40 open tools surveyed, 9 pieces produced) | In progress | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase) |
-| **T5** · AgentOps & DevOps Lab | 9-stage pipeline, v1 context graph (`-33%` local calls) & [5-min demo](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/DEMO.md) | In progress | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase) |
+| **T4** · AI Video Lab | Code-rendered project films (40 open tools surveyed, 15 pieces produced) | In progress | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase) |
+| **T5** · AgentOps & DevOps Lab | 9-stage pipeline, v1 context graph (`-33%` local calls) & [5-min demo](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/DEMO.md) | In progress | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase) · [film](https://zeeekrom.github.io/agentops-devops-lab-showcase/film/) |
 | **T6** · Agent Performance Engineering | Controlled latency, cost & routing benchmarks with `Inspect AI` | Round 1: no win yet | [agent-performance-showcase](https://github.com/Zeeekrom/agent-performance-showcase) |
-| **T7** · Memory & Intelligence Loop | Cross-session memory, read-only triage & human-gated updates | Running | [personal-memory-radar-showcase](https://github.com/Zeeekrom/personal-memory-radar-showcase) |
+| **T7** · Memory & Intelligence Loop | Cross-session memory, read-only triage & human-gated updates | Running | [personal-memory-radar-showcase](https://github.com/Zeeekrom/personal-memory-radar-showcase) · [film](https://zeeekrom.github.io/personal-memory-radar-showcase/film/) |
 
 #### C Series · Beyond Code ([C0](https://github.com/Zeeekrom/c0-beyond-code))
 | | Focus | Stage | Links |

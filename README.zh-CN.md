@@ -14,6 +14,28 @@
   <b><a href="https://zeeekrom.github.io/Zeeekrom/film/">▶ 37 秒认识我</a></b> · 有声音，画面是英文
 </p>
 
+### 项目短片 · films
+
+点图就能看，英文旁白或字幕。
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://zeeekrom.github.io/rivulet-localops/film/"><img src="./assets/films/p1.jpg" alt="Rivulet LocalOps 短片封面，3:43"></a><br><b>P1 · Rivulet LocalOps</b><br>规则做决定，人来签字</td>
+<td align="center" width="33%"><a href="https://zeeekrom.github.io/lifeops-atlas-showcase/video/"><img src="./assets/films/p3.jpg" alt="LifeOps Atlas 短片封面，1:34"></a><br><b>P3 · LifeOps Atlas</b><br>日程、人和机会，放在一处</td>
+<td align="center" width="33%"><a href="https://zeeekrom.github.io/agrisentry/film/"><img src="./assets/films/p5.jpg" alt="AgriSentry 短片封面，2:37"></a><br><b>P5 · AgriSentry</b><br>农场风险早知道，人来批准</td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="https://zeeekrom.github.io/parallax-showcase/film/"><img src="./assets/films/p8.jpg" alt="Parallax 短片封面，0:54"></a><br><b>P8 · Parallax</b><br>两级政府的地址记录，差多少</td>
+<td align="center" width="33%"><a href="https://zeeekrom.github.io/payment-reconciliation-engine/film/"><img src="./assets/films/p9.jpg" alt="Payment Reconciliation Engine 短片封面，3:57"></a><br><b>P9 · Payment Reconciliation Engine</b><br>每道检查都过了，还是错了</td>
+<td align="center" width="33%"><a href="https://zeeekrom.github.io/ai-mini-lab/film/"><img src="./assets/films/t1.jpg" alt="AI Mini Lab 短片封面，0:47"></a><br><b>T1 · AI Mini Lab</b><br>好东西，缩小了做一遍</td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="https://zeeekrom.github.io/ar-glasses-ai-reverse-showcase/film/"><img src="./assets/films/t1-3.jpg" alt="Hardware AI Reverse 短片封面，1:38"></a><br><b>T1.3 · Hardware AI Reverse</b><br>一个 App，管眼镜、耳机和手环</td>
+<td align="center" width="33%"><a href="https://zeeekrom.github.io/agentops-devops-lab-showcase/film/"><img src="./assets/films/t5.jpg" alt="AgentOps &amp; DevOps Lab 短片封面，1:40"></a><br><b>T5 · AgentOps &amp; DevOps Lab</b><br>AI 们干活，我最后点头</td>
+<td align="center" width="33%"><a href="https://zeeekrom.github.io/personal-memory-radar-showcase/film/"><img src="./assets/films/t7.jpg" alt="Memory &amp; Intelligence Loop 短片封面，1:27"></a><br><b>T7 · Memory &amp; Intelligence Loop</b><br>每天的新闻，变成我的待办</td>
+</tr>
+</table>
+
 ### 档案 · dossier
 
 **模型能回答一个问题，还不等于一个能用起来的系统。** 我搭建并测试让人放心依赖的软件：AI 要通过的规则、签字拍板的人，以及事后可核对的记录。
@@ -74,13 +96,13 @@
 #### T 系列 · 技术实验室（[T0](https://github.com/Zeeekrom/t0-tech-lab/blob/main/README.zh-CN.md)）
 | | 方向 | 阶段 | 入口 |
 |:--|:--|:--|:--|
-| **T1** · AI 小实验室 | 小规模复现（第 1 条 Byte-level BPE + `T1.1`–`T1.4` 专项） | 第 1 条已完成 | [ai-mini-lab](https://github.com/Zeeekrom/ai-mini-lab/blob/main/README.zh-CN.md) · [T0 总表](https://github.com/Zeeekrom/t0-tech-lab/blob/main/README.zh-CN.md) |
+| **T1** · AI 小实验室 | 小规模复现（第 1 条 Byte-level BPE + `T1.1`–`T1.4` 专项） | 第 1 条已完成 | [ai-mini-lab](https://github.com/Zeeekrom/ai-mini-lab/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/ai-mini-lab/film/) · [T0 总表](https://github.com/Zeeekrom/t0-tech-lab/blob/main/README.zh-CN.md) |
 | **T2** · 自己搭编程智能体 | 五大代理机制拆解 + Pi SDK 模块 01（执行前审批与循环护栏） | 拆解与模块 01 已验证 | [coding-agents-showcase](https://github.com/Zeeekrom/coding-agents-showcase/blob/main/README.zh-CN.md) |
 | **T3** · AI 验证与评估工具 | P9 独立基线验证 + `delivery_audit` 非技术验货原型 | P9 + 验货原型已跑通 | [ai-verification-evaluation-showcase](https://github.com/Zeeekrom/ai-verification-evaluation-showcase/blob/main/README.zh-CN.md) |
-| **T4** · AI 视频实验室 | 用代码渲染项目讲解片（调研 40 个工具，已出 9 支片子） | 在做 | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase/blob/main/README.zh-CN.md) |
-| **T5** · AgentOps & DevOps Lab | 九段工程流水线、只读上下文图谱 v1（本地探索降 33%）与 [5 分钟演示](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/DEMO.zh-CN.md) | 在做 | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/README.zh-CN.md) |
+| **T4** · AI 视频实验室 | 用代码渲染项目讲解片（调研 40 个工具，已出 15 支片子） | 在做 | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase/blob/main/README.zh-CN.md) |
+| **T5** · AgentOps & DevOps Lab | 九段工程流水线、只读上下文图谱 v1（本地探索降 33%）与 [5 分钟演示](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/DEMO.zh-CN.md) | 在做 | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/agentops-devops-lab-showcase/film/) |
 | **T6** · 智能体性能工程 | 不降质前提下基于 `Inspect AI` 的延迟、成本与路由受控实验 | 首轮：暂无有效优化 | [agent-performance-showcase](https://github.com/Zeeekrom/agent-performance-showcase/blob/main/README.zh-CN.md) |
-| **T7** · 个人记忆与情报闭环 | 跨端记忆、只读情报分诊与人审闸门 | 在跑 | [personal-memory-radar-showcase](https://github.com/Zeeekrom/personal-memory-radar-showcase/blob/main/README.zh-CN.md) |
+| **T7** · 个人记忆与情报闭环 | 跨端记忆、只读情报分诊与人审闸门 | 在跑 | [personal-memory-radar-showcase](https://github.com/Zeeekrom/personal-memory-radar-showcase/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/personal-memory-radar-showcase/film/) |
 
 #### C 系列 · 代码之外的能力（[C0](https://github.com/Zeeekrom/c0-beyond-code/blob/main/README.zh-CN.md)）
 | | 方向 | 阶段 | 入口 |
