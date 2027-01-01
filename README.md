@@ -42,16 +42,6 @@ Click a picture to watch. All in English.
 
 I'm Evan Huang, based in Hobart. Currently acting CTO at [AIA-Institute](https://aia-institute.org/) and studying a Master of Information Technology and Systems at the [University of Tasmania](https://www.utas.edu.au/). Previously I completed four full-time engineering internships (at Qingqiu Technology, [Tencent](https://www.tencent.com/), [Perfect World](https://www.pwrd.com/en/) and [Lilith Games](https://www.lilithgames.com/)) and co-founded two start-ups. Open to AI Engineer, Forward Deployed Engineer (FDE), graduate, part-time and internship roles in Tasmania.
 
-### start here
-
-Three projects, if you only have a few minutes. Each page opens with a 30-second summary: the problem, the result, my part and AI's part, and the limits.
-
-| | The problem | What came out |
-|:--|:--|:--|
-| [**P1 · Rivulet LocalOps**](https://github.com/Zeeekrom/rivulet-localops) | A Tasmanian council has to show which rule it followed and who signed off, even when AI helps sort the requests. | Written rules decide, AI only suggests, a person approves. Of 59 manipulated requests I wrote to attack it, 20 got through at first and none of those 59 do now. Prototype, synthetic requests only. |
-| [**P5 · AgriSentry**](https://github.com/Zeeekrom/agrisentry) | On a small farm, frost and disease risks are spotted late, and nobody can show who decided what. | Every number comes from a rule engine, AI only explains, and a person approves. A Power BI report shows the record. The Power Platform layer is designed, not built yet. Prototype, synthetic data only. |
-| [**T3 · AI Verification & Evaluation**](https://github.com/Zeeekrom/ai-verification-evaluation-showcase) | AI-written code often passes its own tests, because the same misreading ends up in both. | Independent tests, written from a spec I signed off, found 2 defects in my payment project; both are fixed. The tests now catch all 107 bugs planted to check them, up from 104. Tried on one project so far. |
-
 ### experience & products
 
 - **[AIA-Institute](https://aia-institute.org/)** · Acting CTO · Oct 2026 – Jan 2027 — Technical design and build of an AI platform for Australian organisations (pre-release).
@@ -68,7 +58,7 @@ Three projects, if you only have a few minutes. Each page opens with a 30-second
 
 | [**P0 · Projects**](https://github.com/Zeeekrom/p0-projects) | [**T0 · Technology Lab**](https://github.com/Zeeekrom/t0-tech-lab) | [**C0 · Beyond Code**](https://github.com/Zeeekrom/c0-beyond-code) |
 |:--|:--|:--|
-| Systems built from real needs, mostly in Tasmania: what the problem is, what works, and where to inspect it. | Deep-dive technical studies: use a technology, take it apart, rebuild a small part, compare. | Thinking methods & daily AI signal triage: framing problems, verifying claims, closing the loop. |
+| Systems built for real needs, mostly in Tasmania: the problem, how far it got, and where to look. | One technology at a time: use it, take it apart, rebuild a small piece, compare. | How to ask, how far to trust the answer, and how to put a good idea to use. |
 
 ### abilities
 
@@ -77,38 +67,43 @@ Three projects, if you only have a few minutes. Each page opens with a 30-second
 | **AI & Agent Systems** | LLMs, multi-agent systems, MCP, RAG, guardrails, evals, human-in-the-loop | Qingqiu AI Coding IDE · [Rivulet LocalOps](https://github.com/Zeeekrom/rivulet-localops) · [Payment Reconciliation Engine](https://github.com/Zeeekrom/payment-reconciliation-engine) · [AI Verification & Evaluation](https://github.com/Zeeekrom/ai-verification-evaluation-showcase) |
 | **Software, Cloud & Low-Code** | Python, TypeScript, C#/.NET, FastAPI, React, Next.js, Azure, AWS, Docker, n8n, Power Platform | [Strategy&Ops Consultancy](https://strategyandops.net/) · [LifeOps Atlas](https://github.com/Zeeekrom/lifeops-atlas-showcase) · [AgriSentry](https://github.com/Zeeekrom/agrisentry) · [evanh.dev](https://evanh.dev/) |
 | **Data, Architecture & Delivery** | SQL, PostgreSQL, DuckDB, Power BI, Langfuse, data reconciliation, solution architecture, consulting | [Tencent](https://www.tencent.com/) · [Parallax](https://github.com/Zeeekrom/parallax-showcase) · [AgentOps & DevOps Lab](https://github.com/Zeeekrom/agentops-devops-lab-showcase) |
-| **Simulation & Interactive** | Unreal Engine 5, Unity, C++ | [Cyber Finance City](https://github.com/Zeeekrom/cyber-finance-city) · [Little Red: Sequel](https://github.com/Zeeekrom/little-red-sequel) |
+| **Simulation & Interactive** | Unreal Engine 5, Unity, C++ | [Perfect World](https://www.pwrd.com/en/) · [Cyber Finance City](https://github.com/Zeeekrom/cyber-finance-city) · [Little Red: Sequel](https://github.com/Zeeekrom/little-red-sequel) |
 
 ### projects & studies
 
 #### P Series · Systems & Products ([P0](https://github.com/Zeeekrom/p0-projects))
-| | What it is | Links |
+| | What it is for | See it |
 |:--|:--|:--|
-| **P1** · Rivulet LocalOps | Written council policy turned into checks, human approval and an audit record | [repo](https://github.com/Zeeekrom/rivulet-localops) · [film](https://zeeekrom.github.io/rivulet-localops/film/) · [replay](https://rivulet.evanh.dev/) |
-| **P3** · LifeOps Atlas | Personal operations system: AI reads and drafts, never overwrites | [repo](https://github.com/Zeeekrom/lifeops-atlas-showcase) · [film](https://zeeekrom.github.io/lifeops-atlas-showcase/video/) · [replay](https://lifeops.evanh.dev/) |
-| **P5** · AgriSentry | Farm sensor readings turned into risk alerts approved by a person | [repo](https://github.com/Zeeekrom/agrisentry) · [film](https://zeeekrom.github.io/agrisentry/film/) |
-| **P6** · Tasmania Student Notes | Seven-language student publication; multi-role AI newsroom in trial | [repo](https://github.com/Zeeekrom/tasmania-student-notes-showcase) · [site](https://tas-stu-notes-preview.azurewebsites.net/) · [LinkedIn](https://www.linkedin.com/company/144045910/) |
-| **P7** · Evan.H Portfolio | Dual-renderer portfolio with an AI guide grounded strictly in site records | [repo](https://github.com/Zeeekrom/evan-huang-portfolio) · [evanh.dev](https://evanh.dev/) |
-| **P8** · Parallax | Spatial & record reconciliation between two Tasmanian government sources | [repo](https://github.com/Zeeekrom/parallax-showcase) · [film](https://zeeekrom.github.io/parallax-showcase/film/) |
-| **P9** · Payment Reconciliation Engine | Multi-channel settlement with code-level gates the AI cannot override | [repo](https://github.com/Zeeekrom/payment-reconciliation-engine) · [film](https://zeeekrom.github.io/payment-reconciliation-engine/film/) · [replay](https://agent.evanh.dev/) |
-| — · Earlier Interactive Works | Unreal Engine 5 & multi-agent simulation projects | [Cyber Finance City](https://github.com/Zeeekrom/cyber-finance-city) · [Little Red: Sequel](https://github.com/Zeeekrom/little-red-sequel) · [AI Town](https://github.com/Zeeekrom/ai-town-showcase) |
+| **P1** · Rivulet LocalOps | A resident reports a problem to the council, say an overflowing bin. AI helps sort it, written rules decide what happens, and a person signs. I prepared 59 doctored requests to trick it: 20 slipped through at first, and none of those 59 do now. Tried only with made-up requests. | [repo](https://github.com/Zeeekrom/rivulet-localops) · [film](https://zeeekrom.github.io/rivulet-localops/film/) · [replay](https://rivulet.evanh.dev/) |
+| **P3** · LifeOps Atlas | Schedule, contacts, follow-ups and openings in one place, with a report each day that starts with what to look at first. AI can read and draft; only I change a record or send a message. I use it myself. | [repo](https://github.com/Zeeekrom/lifeops-atlas-showcase) · [film](https://zeeekrom.github.io/lifeops-atlas-showcase/video/) · [replay](https://lifeops.evanh.dev/) |
+| **P5** · AgriSentry | On a small farm, frost and disease are often spotted late. Fixed rules work out the risk and raise an alert, AI explains why and can comment on leaf photos, and nothing is done until a person approves. Simulated data; the phone app is not built yet. | [repo](https://github.com/Zeeekrom/agrisentry) · [film](https://zeeekrom.github.io/agrisentry/film/) |
+| **P6** · Tasmania Student Notes | A publication for students in Tasmania. Every story names its sources and a person reads it before it goes out; three issues so far. The website comes in seven languages (preview). Four AIs that research, write and check are still being tested. | [repo](https://github.com/Zeeekrom/tasmania-student-notes-showcase) · [site](https://tas-stu-notes-preview.azurewebsites.net/) · [LinkedIn](https://www.linkedin.com/company/144045910/) |
+| **P7** · Evan.H Portfolio | My own website, in English and Chinese. A talking AI guide in the corner walks you through the page and answers questions, using only what the site says. | [repo](https://github.com/Zeeekrom/evan-huang-portfolio) · [evanh.dev](https://evanh.dev/) |
+| **P8** · Parallax | In Tasmania, the council and the state each publish their own list of addresses, and nobody had published how far the two differ. This checks more than 36,000 addresses in Launceston one by one: 88% match exactly, and every difference is sorted by type. | [repo](https://github.com/Zeeekrom/parallax-showcase) · [film](https://zeeekrom.github.io/parallax-showcase/film/) |
+| **P9** · Payment Reconciliation Engine | Take payments through several companies and their reports often disagree. Fixed rules settle whether each payment really arrived, and conflicts go to a person. AI can look things up and explain, but cannot change the result. The payment channels are simulated. | [repo](https://github.com/Zeeekrom/payment-reconciliation-engine) · [film](https://zeeekrom.github.io/payment-reconciliation-engine/film/) · [replay](https://agent.evanh.dev/) |
+| Cyber Finance City | Learn finance by walking through a 3D city: eight robots each ask a question, and an AI tutor is there to help. Bachelor’s graduation project. | [repo](https://github.com/Zeeekrom/cyber-finance-city) · [film](https://zeeekrom.github.io/cyber-finance-city/film/) |
+| Little Red: Sequel | A playable game demo. The storybook says the wolf eats Little Red; this time she stops following the book. Diploma graduation project, made alone in about three months. | [repo](https://github.com/Zeeekrom/little-red-sequel) · [film](https://zeeekrom.github.io/little-red-sequel/film/) |
+| AI Town | A small town where every resident is an AI with a day of its own. A teacher can pause and replay it, so students see why each one acts as it does. Course project. | [repo](https://github.com/Zeeekrom/ai-town-showcase) |
 
 #### T Series · Technology Labs ([T0](https://github.com/Zeeekrom/t0-tech-lab))
-| | Focus | Stage | Links |
+| | What I am finding out | So far | See it |
 |:--|:--|:--|:--|
-| **T1** · AI Mini Lab | Small-scale reproductions (Entry 01: Byte-level BPE + `T1.1`–`T1.4` tracks) | Entry 01 published | [ai-mini-lab](https://github.com/Zeeekrom/ai-mini-lab) · [film](https://zeeekrom.github.io/ai-mini-lab/film/) · [T0 index](https://github.com/Zeeekrom/t0-tech-lab) |
-| **T2** · Building a Coding Agent | 5-agent teardown + Pi SDK Module 01 (approval gate & loop guard) | Teardown + Module 01 | [coding-agents-showcase](https://github.com/Zeeekrom/coding-agents-showcase) |
-| **T3** · AI Verification & Evaluation | Independent P9 baseline & `delivery_audit` verification prototype | P9 + audit prototype | [ai-verification-evaluation-showcase](https://github.com/Zeeekrom/ai-verification-evaluation-showcase) |
-| **T4** · AI Video Lab | Code-rendered project films (40 open tools surveyed, 15 pieces produced) | In progress | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase) |
-| **T5** · AgentOps & DevOps Lab | 9-stage pipeline, v1 context graph (`-33%` local calls) & [5-min demo](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/DEMO.md) | In progress | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase) · [film](https://zeeekrom.github.io/agentops-devops-lab-showcase/film/) |
-| **T6** · Agent Performance Engineering | Controlled latency, cost & routing benchmarks with `Inspect AI` | Round 1: no win yet | [agent-performance-showcase](https://github.com/Zeeekrom/agent-performance-showcase) |
-| **T7** · Memory & Intelligence Loop | Cross-session memory, read-only triage & human-gated updates | Running | [personal-memory-radar-showcase](https://github.com/Zeeekrom/personal-memory-radar-showcase) · [film](https://zeeekrom.github.io/personal-memory-radar-showcase/film/) |
+| **T1** · AI Mini Lab | New AI projects appear every week, and the only way to know if one is any good is to build it. I pick one and rebuild it small, from scratch. The first was how AI cuts text into pieces before reading it: for the same Chinese passage, the newer way makes nearly 30% fewer pieces, and AI is usually billed by the piece, so fewer pieces cost less. Tested on a few short passages. | Entry 01 published | [repo](https://github.com/Zeeekrom/ai-mini-lab) · [film](https://zeeekrom.github.io/ai-mini-lab/film/) |
+| **T1.3** · Hardware AI Reverse | One phone app for my glasses, earphones and band. When someone speaks, captions and a translation appear on the lens; one press brings up an AI’s answer. Without the glasses, it is read into my ear. | Prototype | [repo](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase) · [film](https://zeeekrom.github.io/ar-glasses-ai-reverse-showcase/film/) |
+| **T2** · Building a Coding Agent | When AI writes code for you, when should it stop and ask? I took five existing tools apart to see how they do it, then rebuilt the first part: risky steps need approval. In a test, the version without it overwrote a protected file; the version with it was stopped. Not yet tried with a real AI model. | First part built | [repo](https://github.com/Zeeekrom/coding-agents-showcase) |
+| **T3** · AI Verification & Evaluation | AI-written code often passes its own tests, because the same misreading ends up in both. Here the tests are written separately, from requirements I have checked, and the result is a report anyone can read without knowing code: accept, accept with conditions, or hold. It found 2 problems in my payment project; both are fixed. | Prototype, tried on one project | [repo](https://github.com/Zeeekrom/ai-verification-evaluation-showcase) |
+| **T4** · AI Video Lab | If you would rather not read the documents, a few minutes of film explains a project. I have AI write each film as code and draw it frame by frame, so the words and numbers on screen come out right. 15 pieces published. | In progress | [repo](https://github.com/Zeeekrom/ai-video-showcase) |
+| **T5** · AgentOps & DevOps Lab | AIs from several companies work like staff: they take jobs from one board, the one that wrote a change never checks it, another company’s AI does, and I have the last word. In a rehearsal, a deliberately broken version went live and was rolled back automatically in 55 seconds. | In progress | [repo](https://github.com/Zeeekrom/agentops-devops-lab-showcase) · [film](https://zeeekrom.github.io/agentops-devops-lab-showcase/film/) |
+| **T6** · Agent Performance Engineering | There are many tips for making AI faster and cheaper. Which ones work? I measured three common ones carefully, and none could be shown to help: about 97% of the time goes on the model’s own thinking and writing, so changes elsewhere do little. | Round 1: no win yet | [repo](https://github.com/Zeeekrom/agent-performance-showcase) |
+| **T7** · Memory & Intelligence Loop | A day’s AI news is forgotten as soon as it is read. This compares what is new with the projects I am working on and lists what could be used where. Only what I approve goes onto that project’s to-do list. | Running | [repo](https://github.com/Zeeekrom/personal-memory-radar-showcase) · [film](https://zeeekrom.github.io/personal-memory-radar-showcase/film/) · [walkthrough](https://zeeekrom.github.io/personal-memory-radar-showcase/walkthrough/) |
+
+T1 has a few more small projects being tried out, all listed in [T0](https://github.com/Zeeekrom/t0-tech-lab).
 
 #### C Series · Beyond Code ([C0](https://github.com/Zeeekrom/c0-beyond-code))
-| | Focus | Stage | Links |
+| | What it is about | So far | See it |
 |:--|:--|:--|:--|
-| **C1** · Thinking Methods for the AI Era | 18 thinking and human-AI working methods, 15 with a real case | 18 methods | [C1](https://github.com/Zeeekrom/c0-beyond-code/blob/main/c1-thinking-methods/README.md) |
-| **C2** · AI Radar | Twice-daily 94-source radar loop from discovery to human-approved adoption | Radar & picking in use | [C2](https://github.com/Zeeekrom/c0-beyond-code/blob/main/c2-ai-radar/README.md) |
+| **C1** · Thinking Methods for the AI Era | How to ask, how far to trust an answer, what to hand to AI and what to keep. 18 methods, 15 of them matched to something that really happened in my projects. | 18 methods | [C1](https://github.com/Zeeekrom/c0-beyond-code/blob/main/c1-thinking-methods/README.md) |
+| **C2** · AI Radar | Good ideas turn up every day, and most stop at “interesting, maybe later”. This is how an idea gets picked, tried once and used in a project, or dropped with the reason written down. | In use | [C2](https://github.com/Zeeekrom/c0-beyond-code/blob/main/c2-ai-radar/README.md) |
 
 ---
 

@@ -42,16 +42,6 @@
 
 我是 Evan Huang，在霍巴特。现任 [AIA-Institute](https://aia-institute.org/) 代理 CTO，在[塔斯马尼亚大学](https://www.utas.edu.au/)读信息技术与系统硕士。此前完成过四段全职工程实习（清秋科技、[腾讯](https://www.tencent.com/)、[完美世界](https://www.pwrd.com/en/)、[莉莉丝](https://www.lilithgames.com/)）并联合创立过两家创业公司。欢迎塔州的 AI 工程师、前线部署工程师（FDE）、毕业生、兼职与实习机会。
 
-### 先看这三个 · start here
-
-只有几分钟的话，先看这三个项目。每个页面开头都有一张「30 秒看懂」小表：问题、结果、哪些是我做的、哪些是 AI 做的，还有局限。
-
-| | 问题 | 做出了什么 |
-|:--|:--|:--|
-| [**P1 · Rivulet LocalOps**](https://github.com/Zeeekrom/rivulet-localops/blob/main/README.zh-CN.md) | 塔州的议会用 AI 帮忙分拣请求，也得说得清每个决定按的是哪条规则、谁签的字。 | 书面规则做决定，AI 只提建议，人来批准。我自己写了 59 条动过手脚的请求去攻它，一开始漏过 20 条，现在这 59 条都过不去了。原型，只用合成的请求。 |
-| [**P5 · AgriSentry**](https://github.com/Zeeekrom/agrisentry/blob/main/README.zh-CN.md) | 小农场的霜冻和病害风险发现得晚，事后也说不清是谁做的决定。 | 数字全部来自规则引擎，AI 只负责解释，人来批准，记录放在 Power BI 报表里。Power Platform 那一层只设计好，还没搭。原型，只用合成数据。 |
-| [**T3 · AI 验证与评估工具**](https://github.com/Zeeekrom/ai-verification-evaluation-showcase/blob/main/README.zh-CN.md) | AI 写的代码常常能过自己写的测试，因为需求读错了，两边会一起错。 | 按我确认过的规格另写测试，在我的支付项目里查出 2 个缺陷，都修好了。为检验测试故意埋的 107 个 bug，从抓到 104 个变成全部抓到。目前只在一个项目上试过。 |
-
 ### 经历与上线产品
 
 - **[AIA-Institute](https://aia-institute.org/)** · 代理 CTO · 2026 年 10 月 – 2027 年 1 月 — 面向澳大利亚机构的 AI 平台技术设计与搭建（未公开发布）。
@@ -68,7 +58,7 @@
 
 | [**P0 · 项目作品集**](https://github.com/Zeeekrom/p0-projects/blob/main/README.zh-CN.md) | [**T0 · 技术实验室**](https://github.com/Zeeekrom/t0-tech-lab/blob/main/README.zh-CN.md) | [**C0 · 代码之外的能力**](https://github.com/Zeeekrom/c0-beyond-code/blob/main/README.zh-CN.md) |
 |:--|:--|:--|
-| 从实际需求出发做的系统，多数来自塔州：对应需求、验证结果与在线入口。 | 一次钻一项技术：用、拆、重建一小块、对比，沉淀回产品项目。 | 思维方法与每日 AI 信号分诊：怎么提问、怎么核查、怎么闭环落地。 |
+| 从实际需求出发做的系统，多数来自塔州：解决什么问题、做到哪一步、在哪里看。 | 一次弄懂一项技术：先用，再拆开，自己重做一小块，比一比。 | 怎么提问、答案信几分、看到的好东西怎么用起来。 |
 
 ### 能力 · abilities
 
@@ -77,38 +67,43 @@
 | **AI 与智能体系统** | 大模型、多智能体、MCP、RAG、护栏、评测与人工审批闭环 | 清秋 AI 编程 IDE · [Rivulet LocalOps](https://github.com/Zeeekrom/rivulet-localops/blob/main/README.zh-CN.md) · [Payment Reconciliation Engine](https://github.com/Zeeekrom/payment-reconciliation-engine/blob/main/README.zh-CN.md) · [AI 验证与评估工具](https://github.com/Zeeekrom/ai-verification-evaluation-showcase/blob/main/README.zh-CN.md) |
 | **软件、云与低代码** | Python、TypeScript、C#/.NET、FastAPI、React、Next.js、Azure、AWS、Docker、n8n、Power Platform | [Strategy&Ops Consultancy](https://strategyandops.net/) · [LifeOps Atlas](https://github.com/Zeeekrom/lifeops-atlas-showcase/blob/main/README.zh-CN.md) · [AgriSentry](https://github.com/Zeeekrom/agrisentry/blob/main/README.zh-CN.md) · [evanh.dev](https://evanh.dev/zh/) |
 | **数据、架构与交付** | SQL、PostgreSQL、DuckDB、Power BI、Langfuse、数据对账、方案架构与技术咨询 | [腾讯](https://www.tencent.com/) · [Parallax](https://github.com/Zeeekrom/parallax-showcase/blob/main/README.zh-CN.md) · [AgentOps & DevOps Lab](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/README.zh-CN.md) |
-| **仿真与交互技术** | Unreal Engine 5、Unity、C++ | [Cyber Finance City](https://github.com/Zeeekrom/cyber-finance-city/blob/main/README.zh-CN.md) · [Little Red: Sequel](https://github.com/Zeeekrom/little-red-sequel/blob/main/README.zh-CN.md) |
+| **仿真与交互技术** | Unreal Engine 5、Unity、C++ | [完美世界](https://www.pwrd.com/en/) · [Cyber Finance City](https://github.com/Zeeekrom/cyber-finance-city/blob/main/README.zh-CN.md) · [Little Red: Sequel](https://github.com/Zeeekrom/little-red-sequel/blob/main/README.zh-CN.md) |
 
 ### 项目与研究
 
 #### P 系列 · 系统与产品（[P0](https://github.com/Zeeekrom/p0-projects/blob/main/README.zh-CN.md)）
-| | 是什么 | 入口 |
+| | 做什么用的 | 去看 |
 |:--|:--|:--|
-| **P1** · Rivulet LocalOps | 把书面议会政策变成规则检查、人工审批和审计账本 | [仓库](https://github.com/Zeeekrom/rivulet-localops/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/rivulet-localops/film/) · [回放](https://rivulet.evanh.dev/) |
-| **P3** · LifeOps Atlas | 个人运营系统：AI 只读与起草，不能越权改记录 | [仓库](https://github.com/Zeeekrom/lifeops-atlas-showcase/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/lifeops-atlas-showcase/video/) · [回放](https://lifeops.evanh.dev/) |
-| **P5** · AgriSentry | 把农场传感器读数变成由人签批的风险预警 | [仓库](https://github.com/Zeeekrom/agrisentry/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/agrisentry/film/) |
-| **P6** · Tasmania Student Notes | 七种语言学生刊物；多角色 AI 编辑部试运行中 | [仓库](https://github.com/Zeeekrom/tasmania-student-notes-showcase/blob/main/README.zh-CN.md) · [网站](https://tas-stu-notes-preview.azurewebsites.net/) · [领英主页](https://www.linkedin.com/company/144045910/) |
-| **P7** · Evan.H Portfolio | 双渲染个人网站，AI 导览严格基于站内记录作答 | [仓库](https://github.com/Zeeekrom/evan-huang-portfolio/blob/main/README.zh-CN.md) · [evanh.dev](https://evanh.dev/zh/) |
-| **P8** · Parallax | 塔州两级政府公开地址记录的跨源对账 | [仓库](https://github.com/Zeeekrom/parallax-showcase/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/parallax-showcase/film/) |
-| **P9** · Payment Reconciliation Engine | 多渠道付款对账，带 AI 绕不过去的代码级安全闸门 | [仓库](https://github.com/Zeeekrom/payment-reconciliation-engine/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/payment-reconciliation-engine/film/) · [回放](https://agent.evanh.dev/) |
-| — · 早期交互作品 | Unreal Engine 5 与多智能体仿真作品 | [Cyber Finance City](https://github.com/Zeeekrom/cyber-finance-city/blob/main/README.zh-CN.md) · [Little Red: Sequel](https://github.com/Zeeekrom/little-red-sequel/blob/main/README.zh-CN.md) · [AI Town](https://github.com/Zeeekrom/ai-town-showcase/blob/main/README.zh-CN.md) |
+| **P1** · Rivulet LocalOps | 居民向议会报一个问题，比如垃圾桶满了：AI 帮忙分类，怎么处理按写好的规章定，最后由人签字。我备了 59 条动过手脚的请求去骗它，一开始混过去 20 条，现在这 59 条都过不了。只用编造的请求试过。 | [仓库](https://github.com/Zeeekrom/rivulet-localops/blob/main/README.zh-CN.md) · [短片](https://zeeekrom.github.io/rivulet-localops/film/) · [回放](https://rivulet.evanh.dev/zh/) |
+| **P3** · LifeOps Atlas | 日程、联系人、要跟进的事和机会都放在一处，每天出一份报告，开头先说该看哪几件。AI 能读、能起草；改记录、发消息只能我自己来。我自己在用。 | [仓库](https://github.com/Zeeekrom/lifeops-atlas-showcase/blob/main/README.zh-CN.md) · [短片](https://zeeekrom.github.io/lifeops-atlas-showcase/video/) · [回放](https://lifeops.evanh.dev/zh/) |
+| **P5** · AgriSentry | 小农场的霜冻和病害常常发现得晚。它按固定规则算出风险、发出提醒，AI 讲清楚为什么，也能看叶片照片给建议；要动手的事得有人批准。用的是模拟数据，手机应用还没做。 | [仓库](https://github.com/Zeeekrom/agrisentry/blob/main/README.zh-CN.md) · [短片](https://zeeekrom.github.io/agrisentry/film/) |
+| **P6** · Tasmania Student Notes | 给塔州学生看的刊物，每条消息都写明来源，由人看过才发，已经出了三期。网站有七种语言（预览版）；让四个 AI 分工查、写、核对，还在试。 | [仓库](https://github.com/Zeeekrom/tasmania-student-notes-showcase/blob/main/README.zh-CN.md) · [网站](https://tas-stu-notes-preview.azurewebsites.net/) · [领英主页](https://www.linkedin.com/company/144045910/) |
+| **P7** · Evan.H Portfolio | 我的个人网站，中英文都有。角落里有一个会说话的 AI 导览（英文），边翻页边讲，也能回答问题，只照网站上写的内容答。 | [仓库](https://github.com/Zeeekrom/evan-huang-portfolio/blob/main/README.zh-CN.md) · [evanh.dev](https://evanh.dev/zh/) |
+| **P8** · Parallax | 塔州的地址，议会和州政府各公开一份，没人公布过两份差多少。这里把 Launceston 的 3.6 万多个地址逐个对了一遍：88% 完全一样，不一样的每一处都归了类。 | [仓库](https://github.com/Zeeekrom/parallax-showcase/blob/main/README.zh-CN.md) · [短片](https://zeeekrom.github.io/parallax-showcase/film/) |
+| **P9** · Payment Reconciliation Engine | 通过几家支付公司收款，各家的报告常常对不上。它按固定规则定下每笔钱到底收没收到，互相矛盾的交给人；AI 只能帮忙查和解释，改不了结果。支付渠道是模拟的。 | [仓库](https://github.com/Zeeekrom/payment-reconciliation-engine/blob/main/README.zh-CN.md) · [短片](https://zeeekrom.github.io/payment-reconciliation-engine/film/) · [回放](https://agent.evanh.dev/zh/) |
+| Cyber Finance City | 走进一座 3D 城市学金融：八个机器人各出一道题，随时可以问 AI 导师。本科毕业设计。 | [仓库](https://github.com/Zeeekrom/cyber-finance-city/blob/main/README.zh-CN.md) · [短片](https://zeeekrom.github.io/cyber-finance-city/film/) |
+| Little Red: Sequel | 一个能玩的游戏 Demo：童话书写好了小红帽会被狼吃掉，这一次她不照着走。专科毕业设计，一个人做了大约三个月。 | [仓库](https://github.com/Zeeekrom/little-red-sequel/blob/main/README.zh-CN.md) · [短片](https://zeeekrom.github.io/little-red-sequel/film/) |
+| AI Town | 一座小镇，居民都是 AI，各过各的日子。老师可以暂停、回放，让学生看懂它们为什么这么做。课程项目。 | [仓库](https://github.com/Zeeekrom/ai-town-showcase/blob/main/README.zh-CN.md) |
 
 #### T 系列 · 技术实验室（[T0](https://github.com/Zeeekrom/t0-tech-lab/blob/main/README.zh-CN.md)）
-| | 方向 | 阶段 | 入口 |
+| | 在弄明白什么 | 现在到哪 | 去看 |
 |:--|:--|:--|:--|
-| **T1** · AI 小实验室 | 小规模复现（第 1 条 Byte-level BPE + `T1.1`–`T1.4` 专项） | 第 1 条已完成 | [ai-mini-lab](https://github.com/Zeeekrom/ai-mini-lab/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/ai-mini-lab/film/) · [T0 总表](https://github.com/Zeeekrom/t0-tech-lab/blob/main/README.zh-CN.md) |
-| **T2** · 自己搭编程智能体 | 五大代理机制拆解 + Pi SDK 模块 01（执行前审批与循环护栏） | 拆解与模块 01 已验证 | [coding-agents-showcase](https://github.com/Zeeekrom/coding-agents-showcase/blob/main/README.zh-CN.md) |
-| **T3** · AI 验证与评估工具 | P9 独立基线验证 + `delivery_audit` 非技术验货原型 | P9 + 验货原型已跑通 | [ai-verification-evaluation-showcase](https://github.com/Zeeekrom/ai-verification-evaluation-showcase/blob/main/README.zh-CN.md) |
-| **T4** · AI 视频实验室 | 用代码渲染项目讲解片（调研 40 个工具，已出 15 支片子） | 在做 | [ai-video-showcase](https://github.com/Zeeekrom/ai-video-showcase/blob/main/README.zh-CN.md) |
-| **T5** · AgentOps & DevOps Lab | 九段工程流水线、只读上下文图谱 v1（本地探索降 33%）与 [5 分钟演示](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/DEMO.zh-CN.md) | 在做 | [agentops-devops-lab-showcase](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/agentops-devops-lab-showcase/film/) |
-| **T6** · 智能体性能工程 | 不降质前提下基于 `Inspect AI` 的延迟、成本与路由受控实验 | 首轮：暂无有效优化 | [agent-performance-showcase](https://github.com/Zeeekrom/agent-performance-showcase/blob/main/README.zh-CN.md) |
-| **T7** · 个人记忆与情报闭环 | 跨端记忆、只读情报分诊与人审闸门 | 在跑 | [personal-memory-radar-showcase](https://github.com/Zeeekrom/personal-memory-radar-showcase/blob/main/README.zh-CN.md) · [影片](https://zeeekrom.github.io/personal-memory-radar-showcase/film/) |
+| **T1** · AI 小实验室 | 每周都有新的 AI 项目冒出来，有没有用，自己做一遍才知道。我每次挑一个，缩小了从头做。第一个做的是「AI 读字之前，怎么把文字切成小块」：同一段中文，新切法比旧切法少切近三成，用 AI 多半按块数收费，块少就省钱。只测了几段短文。 | 第 1 条已完成 | [仓库](https://github.com/Zeeekrom/ai-mini-lab/blob/main/README.zh-CN.md) · [短片](https://zeeekrom.github.io/ai-mini-lab/film/) |
+| **T1.3** · 硬件 AI 逆向 | 一个手机 App，管我的眼镜、耳机和手环。别人说话，镜片上出字幕和翻译；按一下，出 AI 的回答；不戴眼镜，就念到耳朵里。 | 原型 | [仓库](https://github.com/Zeeekrom/ar-glasses-ai-reverse-showcase/blob/main/README.zh-CN.md) · [短片](https://zeeekrom.github.io/ar-glasses-ai-reverse-showcase/film/) |
+| **T2** · 自己搭编程智能体 | AI 替人写代码时，什么时候该停下来问一声？我拆开五个现成的工具看它们怎么做，再自己做出第一块（模块 01）：危险动作先批准。试的时候，没加的那个把不该动的文件盖掉了，加了的拦住了。还没接真的 AI 模型试。 | 模块 01 已验证 | [仓库](https://github.com/Zeeekrom/coding-agents-showcase/blob/main/README.zh-CN.md) |
+| **T3** · AI 验证与评估工具 | AI 写的代码常常能过自己写的测试，因为要求读错了，两边会一起错。这里的测试另外写，只照我确认过的要求来，再出一张不懂代码也看得懂的验货单：可接收、有条件接收、暂缓收货。在我的支付项目里查出 2 个问题，都修好了。 | 验货原型已跑通 | [仓库](https://github.com/Zeeekrom/ai-verification-evaluation-showcase/blob/main/README.zh-CN.md) |
+| **T4** · AI 视频实验室 | 不想读文档的人，花几分钟看片子就能懂一个项目。我让 AI 把片子写成代码，一帧一帧画出来，画面上的字和数字才准。已经发布 15 件作品。 | 在做 | [仓库](https://github.com/Zeeekrom/ai-video-showcase/blob/main/README.zh-CN.md) |
+| **T5** · AgentOps & DevOps Lab | 让几家公司的 AI 像员工一样干活：从一块看板上领活，写的那个不检查自己，换一家的 AI 来查，最后我点头。演练时上线一个故意做坏的版本，55 秒就自动退了回去。 | 在做 | [仓库](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/README.zh-CN.md) · [短片](https://zeeekrom.github.io/agentops-devops-lab-showcase/film/) |
+| **T6** · 智能体性能工程 | 让 AI 更快、更省的办法很多，哪个真有用？我挑三种常见的认真量了一遍，没有一种能证明有效：约 97% 的时间花在模型自己想和写上，改别的地方帮不上多少。 | 首轮：暂无有效优化 | [仓库](https://github.com/Zeeekrom/agent-performance-showcase/blob/main/README.zh-CN.md) |
+| **T7** · 个人记忆与情报闭环 | 每天的 AI 新闻，读完就忘。它把新消息和我手上的项目对一遍，列出哪一条能用在哪里；我点了头的，才记进那个项目的待办。 | 在跑 | [仓库](https://github.com/Zeeekrom/personal-memory-radar-showcase/blob/main/README.zh-CN.md) · [短片](https://zeeekrom.github.io/personal-memory-radar-showcase/film/) · [技术讲解](https://zeeekrom.github.io/personal-memory-radar-showcase/walkthrough/) |
+
+T1 下面还有几个在试的小项目，都列在 [T0](https://github.com/Zeeekrom/t0-tech-lab/blob/main/README.zh-CN.md)。
 
 #### C 系列 · 代码之外的能力（[C0](https://github.com/Zeeekrom/c0-beyond-code/blob/main/README.zh-CN.md)）
-| | 方向 | 阶段 | 入口 |
+| | 讲什么 | 现在到哪 | 去看 |
 |:--|:--|:--|:--|
-| **C1** · AI 时代的思维方法 | 收录 18 条思维与人机协作方法，15 条有真事对照 | 18 条方法 | [C1](https://github.com/Zeeekrom/c0-beyond-code/blob/main/c1-thinking-methods/README.zh-CN.md) |
-| **C2** · AI 雷达 | 一天两次从 94 个信源筛选想法并闭环对接项目 | 雷达与人来挑在用 | [C2](https://github.com/Zeeekrom/c0-beyond-code/blob/main/c2-ai-radar/README.zh-CN.md) |
+| **C1** · AI 时代的思维方法 | 怎么提问，答案信几分，什么交给 AI、什么留给自己。收了 18 条方法，其中 15 条对着我项目里真发生过的事。 | 18 条方法 | [C1](https://github.com/Zeeekrom/c0-beyond-code/blob/main/c1-thinking-methods/README.zh-CN.md) |
+| **C2** · AI 雷达 | 每天都有好想法，多数停在「有意思，以后再做」。这里讲一个想法怎么被挑出来、试一次、用进项目，或者写明理由放弃。 | 在用 | [C2](https://github.com/Zeeekrom/c0-beyond-code/blob/main/c2-ai-radar/README.zh-CN.md) |
 
 ---
 
