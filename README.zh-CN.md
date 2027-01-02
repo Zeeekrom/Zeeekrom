@@ -31,14 +31,14 @@
 </tr>
 <tr>
 <td align="center" width="33%"><a href="https://zeeekrom.github.io/ar-glasses-ai-reverse-showcase/film/"><img src="./assets/films/t1-3.jpg" alt="Hardware AI Reverse 短片封面，1:38"></a><br><b>T1.3 · Hardware AI Reverse</b><br>一个 App，管眼镜、耳机和手环</td>
-<td align="center" width="33%"><a href="https://zeeekrom.github.io/agentops-devops-lab-showcase/film/"><img src="./assets/films/t5.jpg" alt="AgentOps &amp; DevOps Lab 短片封面，1:40"></a><br><b>T5 · AgentOps &amp; DevOps Lab</b><br>AI 们干活，我最后点头</td>
+<td align="center" width="33%"><a href="https://zeeekrom.github.io/agentops-devops-lab-showcase/film/"><img src="./assets/films/t5.jpg" alt="AgentOps &amp; DevOps Lab 短片封面，1:40"></a><br><b>T5 · AgentOps &amp; DevOps Lab</b><br>我搭的流水线：让 AI 互相检查</td>
 <td align="center" width="33%"><a href="https://zeeekrom.github.io/personal-memory-radar-showcase/film/"><img src="./assets/films/t7.jpg" alt="Memory &amp; Intelligence Loop 短片封面，1:27"></a><br><b>T7 · Memory &amp; Intelligence Loop</b><br>每天的新闻，变成我的待办</td>
 </tr>
 </table>
 
 ### 档案 · dossier
 
-**模型能回答一个问题，还不等于一个能用起来的系统。** 我搭建并测试让人放心依赖的软件：AI 要通过的规则、签字拍板的人，以及事后可核对的记录。
+**我做 AI，再想办法把它弄坏。** 做给团队用的工具时，我会先定好 AI 要守的规则、由谁签字，再留下能核对的记录，最后教会大家用。
 
 我是 Evan Huang，在塔斯马尼亚（澳大利亚）。现任 [AIA-Institute](https://aia-institute.org/) 代理 CTO，在[塔斯马尼亚大学](https://www.utas.edu.au/)读信息技术与系统硕士。此前完成过四段全职工程实习（清秋科技、[腾讯](https://www.tencent.com/)、[完美世界](https://www.pwrd.com/en/)、[莉莉丝](https://www.lilithgames.com/)）并联合创立过两家创业公司。欢迎 AI 工程师、前线部署工程师（FDE）、毕业生、兼职与实习机会。
 
@@ -65,11 +65,11 @@
 <details>
 <summary><b>每段做了什么</b></summary>
 
-- **[AIA-Institute](https://aia-institute.org/)** · 代理 CTO · 2026 年 10 月 – 2027 年 1 月 — 接手全部技术工作，把一套写好但还没实现的方法做成研究院的第一个产品，按计划的日期冻结。有约 60 轮独立复测和 1,200 多个自动化测试把关。还写了操作手册，创始人不靠我也能出报告。
+- **[AIA-Institute](https://aia-institute.org/)** · 代理 CTO · 2026 年 10 月 – 2027 年 1 月 — 接手全部技术工作，把一套写好但还没实现的方法做成研究院的第一个产品，按计划的日期冻结。有隔离记忆和上下文的 AI 审查员做的约 60 轮独立复测，和 1,200 多个自动化测试把关。还写了操作手册，创始人不靠我也能出报告。
 - **[Strategy&Ops Consultancy](https://strategyandops.net/)** · IT & Digital Systems Intern · 2026 年 9 月 – 12 月 — 维护培训平台，并上线了一个可以搜索的成员目录（<a href="https://strategyandops.net/sustainability-training-institute/">Sustainability Training Institute</a>）。
 - **清秋科技** · 软件工程实习 · 2025 – 26 — 做一个 AI 编程工具：把 Codex 和 Claude 接进去，管好提示词和上下文，写工作流和测试。
 - **[腾讯](https://www.tencent.com/)** · 游戏系统技术实习 · 2025 — 分析大量游戏数据，给数值建模，写玩法原型并测试。
-- **Malou Media（创业）** · 联合创始人、招聘经理 · 2024 – 25 — 一个人负责 20 人团队的招聘和入职：筛了 300 多位候选人，把招聘流程标准化。
+- **Malou Media（创业）** · 联合创始人、招聘经理 · 2024 – 25 — 一个人负责 20 人团队的招聘：筛了 300 多位候选人，把招聘流程标准化。
 - **[完美世界](https://www.pwrd.com/en/)** · AI 工作流工程实习 · 2023 – 24 — 整理训练 AI 用的素材，微调模型，把游戏的构建流程做成自动的。
 - **AR Platform（创业）** · 联合创始人、技术负责人 · 2023 – 24 — 做了一套自动流程，把平面素材变成 3D 内容，用在按地点触发的 AR 应用里。
 - **[莉莉丝](https://www.lilithgames.com/)** · AI 工作流工程实习 · 2023 — 写脚本批量处理重复的活，微调模型，搭好用 AI 出素材的流程，并教团队用。

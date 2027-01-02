@@ -31,14 +31,14 @@ Click a picture to watch. All in English.
 </tr>
 <tr>
 <td align="center" width="33%"><a href="https://zeeekrom.github.io/ar-glasses-ai-reverse-showcase/film/"><img src="./assets/films/t1-3.jpg" alt="Hardware AI Reverse film cover, 1:38"></a><br><b>T1.3 · Hardware AI Reverse</b><br>One app for glasses, earphones and band</td>
-<td align="center" width="33%"><a href="https://zeeekrom.github.io/agentops-devops-lab-showcase/film/"><img src="./assets/films/t5.jpg" alt="AgentOps &amp; DevOps Lab film cover, 1:40"></a><br><b>T5 · AgentOps &amp; DevOps Lab</b><br>AI agents work, I have the last word</td>
+<td align="center" width="33%"><a href="https://zeeekrom.github.io/agentops-devops-lab-showcase/film/"><img src="./assets/films/t5.jpg" alt="AgentOps &amp; DevOps Lab film cover, 1:40"></a><br><b>T5 · AgentOps &amp; DevOps Lab</b><br>A pipeline I built: AIs check each other</td>
 <td align="center" width="33%"><a href="https://zeeekrom.github.io/personal-memory-radar-showcase/film/"><img src="./assets/films/t7.jpg" alt="Memory &amp; Intelligence Loop film cover, 1:27"></a><br><b>T7 · Memory &amp; Intelligence Loop</b><br>The day’s news, turned into my to-dos</td>
 </tr>
 </table>
 
 ### dossier
 
-**A model that answers is not a system that runs.** I build and test software other people have to rely on: the rules an AI has to pass, the person who signs, and the record that lets someone check it afterwards.
+**I build AI, then try to break it.** For a tool a team will use, I settle the rules the AI must follow and who signs off, keep a record that can be checked afterwards, and then teach people how to use it.
 
 I'm Evan Huang, based in Tasmania, Australia. Currently acting CTO at [AIA-Institute](https://aia-institute.org/) and studying a Master of Information Technology and Systems at the [University of Tasmania](https://www.utas.edu.au/). Previously I completed four full-time engineering internships (at Qingqiu Technology, [Tencent](https://www.tencent.com/), [Perfect World](https://www.pwrd.com/en/) and [Lilith Games](https://www.lilithgames.com/)) and co-founded two start-ups. Open to AI Engineer, Forward Deployed Engineer (FDE), graduate, part-time and internship roles.
 
@@ -65,11 +65,11 @@ I'm Evan Huang, based in Tasmania, Australia. Currently acting CTO at [AIA-Insti
 <details>
 <summary><b>What I did in each</b></summary>
 
-- **[AIA-Institute](https://aia-institute.org/)** · Acting CTO · Oct 2026 – Jan 2027 — Took on the whole technical side and turned a documented but unbuilt method into the institute's first product, frozen on the planned date. About 60 rounds of independent re-testing and 1,200+ automated tests back it. I also wrote the runbook, so the founders can produce a report without me.
+- **[AIA-Institute](https://aia-institute.org/)** · Acting CTO · Oct 2026 – Jan 2027 — Took on the whole technical side and turned a documented but unbuilt method into the institute's first product, frozen on the planned date. About 60 rounds of independent re-testing by AI reviewers with isolated memory and context, and 1,200+ automated tests, back it. I also wrote the runbook, so the founders can produce a report without me.
 - **[Strategy&Ops Consultancy](https://strategyandops.net/)** · IT & Digital Systems Intern · Sep – Dec 2026 — Kept the training platform running and delivered a searchable member directory (<a href="https://strategyandops.net/sustainability-training-institute/">Sustainability Training Institute</a>).
 - **Qingqiu Technology** · Software Engineer Intern · 2025 – 26 — Worked on an AI coding tool: connected Codex and Claude, managed prompts and context, and built workflows and tests.
 - **[Tencent](https://www.tencent.com/)** · Technical Systems Intern · 2025 — Analysed large-scale game data, modelled the numbers, and built and tested gameplay prototypes.
-- **Malou Media (start-up)** · Co-founder, Recruitment Manager · 2024 – 25 — Ran recruitment and onboarding single-handed for a 20-person team: screened 300+ candidates and standardised the process.
+- **Malou Media (start-up)** · Co-founder, Recruitment Manager · 2024 – 25 — Ran recruitment single-handed for a 20-person team: screened 300+ candidates and standardised the process.
 - **[Perfect World](https://www.pwrd.com/en/)** · AI Workflow Engineering Intern · 2023 – 24 — Prepared the material AI models learn from, fine-tuned models, and automated the game build process.
 - **AR Platform (start-up)** · Co-founder, Technical Lead · 2023 – 24 — Built an automated pipeline that turns 2D material into 3D content for location-based AR apps.
 - **[Lilith Games](https://www.lilithgames.com/)** · AI Workflow Engineering Intern · 2023 — Scripted away repetitive work, fine-tuned models, and set up AI content pipelines the team learned to use.
