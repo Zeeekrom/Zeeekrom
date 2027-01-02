@@ -38,7 +38,7 @@ Click a picture to watch. All in English.
 
 ### dossier
 
-**I build AI, then try to break it.** For a tool a team will use, I settle the rules the AI must follow and who signs off, keep a record that can be checked afterwards, and then teach people how to use it.
+**I learn how your team works first, then build the AI and test it before you rely on it.** We agree at the start what the AI may not touch and who signs off. I keep a record you can check afterwards, and teach people how to use it.
 
 I'm Evan Huang, based in Tasmania, Australia. Currently acting CTO at [AIA-Institute](https://aia-institute.org/) and studying a Master of Information Technology and Systems at the [University of Tasmania](https://www.utas.edu.au/). Previously I completed four full-time engineering internships (at Qingqiu Technology, [Tencent](https://www.tencent.com/), [Perfect World](https://www.pwrd.com/en/) and [Lilith Games](https://www.lilithgames.com/)) and co-founded two start-ups. Open to AI Engineer, Forward Deployed Engineer (FDE), graduate, part-time and internship roles.
 
